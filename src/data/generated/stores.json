@@ -5434,7 +5434,6 @@
    "SM",
    "TR",
    "UA",
-   "US",
    "VA",
    "XK",
    "YT"
@@ -6011,6 +6010,7 @@
    "SK",
    "US"
   ],
+  "returnDays": 14,
   "priced": "USD"
  },
  "reternity": {
