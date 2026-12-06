@@ -556,7 +556,7 @@
   "currency": "EUR",
   "url": "https://nofaithstudios.com/products/obscura-wool-bomber-female-grey",
   "image": "https://cdn.shopify.com/s/files/1/0556/0084/0844/files/IMG_7250.jpg?v=1795304442",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-23T12:36:43+01:00"
  },
  {
@@ -976,7 +976,7 @@
   "currency": "EUR",
   "url": "https://nofaithstudios.com/products/dust-canvas-jacket-grey-female",
   "image": "https://cdn.shopify.com/s/files/1/0556/0084/0844/files/IMG_6854.jpg?v=1795297057",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-23T12:36:17+01:00"
  },
  {
@@ -1060,7 +1060,7 @@
   "currency": "EUR",
   "url": "https://nofaithstudios.com/products/obscura-wool-bomber-female",
   "image": "https://cdn.shopify.com/s/files/1/0556/0084/0844/files/IMG_7246.jpg?v=1795304160",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-23T12:36:12+01:00"
  },
  {
@@ -1298,7 +1298,7 @@
   "currency": "EUR",
   "url": "https://nofaithstudios.com/products/fur-flight-canvas-parka-black",
   "image": "https://cdn.shopify.com/s/files/1/0556/0084/0844/files/IMG_5707.jpg?v=1795247381",
-  "inStock": false,
+  "inStock": true,
   "publishedAt": "2026-11-23T12:35:57+01:00"
  },
  {
@@ -1741,12 +1741,12 @@
   "title": "JAPANESE WORKERS WOOL PANTS",
   "category": "pants",
   "gender": "u",
-  "price": 170,
-  "compareAt": 220,
+  "price": 220,
+  "compareAt": null,
   "currency": "EUR",
   "url": "https://nofaithstudios.com/products/japanese-workers-wool-pants",
   "image": "https://cdn.shopify.com/s/files/1/0556/0084/0844/files/A4E714F9-D2C1-45E8-8316-202E808D0460.jpg?v=1795196287",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-23T12:35:30+01:00"
  },
  {
@@ -2194,7 +2194,7 @@
   "currency": "USD",
   "url": "https://societydenobodies.com/products/dont-smoke-tee",
   "image": "https://cdn.shopify.com/s/files/1/0512/7900/3840/files/TEE.png?v=1795101781",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-19T16:23:44+01:00"
  },
  {
@@ -3514,20 +3514,6 @@
   "publishedAt": "2026-01-01T16:45:18+01:00"
  },
  {
-  "id": "club-de-presage-hoodie-eat-pussy-its-vegan-graphic-vegan-pride-hoodie",
-  "brandId": "club-de-presage",
-  "title": "EAT PUSSY ITS VEGAN HOODIE",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 79.95,
-  "compareAt": null,
-  "currency": "EUR",
-  "url": "https://clubpresage.com/products/hoodie-eat-pussy-its-vegan-graphic-vegan-pride-hoodie",
-  "image": "https://cdn.shopify.com/s/files/1/0530/7586/9859/files/veganhoodie.png?v=1767282687",
-  "inStock": true,
-  "publishedAt": "2026-01-01T16:44:20+01:00"
- },
- {
   "id": "club-de-presage-hoodie-super-rich-kids-with-nothing-but-fake-friends-graphic-back-pullover",
   "brandId": "club-de-presage",
   "title": "RICH KIDS HOODIE",
@@ -3764,20 +3750,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0530/7586/9859/files/sextapeblack.png?v=1766299857",
   "inStock": true,
   "publishedAt": "2025-12-21T07:49:15+01:00"
- },
- {
-  "id": "club-de-presage-eat-pussy-its-vegan-statement-shirt",
-  "brandId": "club-de-presage",
-  "title": "EAT PUSSY ITS VEGAN TEE",
-  "category": "tee",
-  "gender": "u",
-  "price": 39.95,
-  "compareAt": null,
-  "currency": "EUR",
-  "url": "https://clubpresage.com/products/eat-pussy-its-vegan-statement-shirt",
-  "image": "https://cdn.shopify.com/s/files/1/0530/7586/9859/files/eatpussyitsveganwhite.png?v=1766298570",
-  "inStock": true,
-  "publishedAt": "2025-12-21T07:28:29+01:00"
  },
  {
   "id": "club-de-presage-graphic-tee-everything-i-love-is-illegal-expensive-or-has-big-tits-bold-pink-text",
@@ -4184,6 +4156,34 @@
   "image": "https://cdn.shopify.com/s/files/1/0530/7586/9859/files/ai_black.png?v=1767287001",
   "inStock": true,
   "publishedAt": "2025-12-15T18:49:01+01:00"
+ },
+ {
+  "id": "club-de-presage-im-scared-of-girls-funny-graphic-tee",
+  "brandId": "club-de-presage",
+  "title": "SCARED OF GIRLS TEE",
+  "category": "tee",
+  "gender": "u",
+  "price": 39.95,
+  "compareAt": null,
+  "currency": "EUR",
+  "url": "https://clubpresage.com/products/im-scared-of-girls-funny-graphic-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0530/7586/9859/files/scaredblack.png?v=1765816216",
+  "inStock": true,
+  "publishedAt": "2025-12-15T17:28:31+01:00"
+ },
+ {
+  "id": "club-de-presage-graphic-t-shirt-nobody-cares-until-you-re-rich-pretty-or-dead-statement-tee",
+  "brandId": "club-de-presage",
+  "title": "NOBODY CARES TEE",
+  "category": "tee",
+  "gender": "u",
+  "price": 39.95,
+  "compareAt": null,
+  "currency": "EUR",
+  "url": "https://clubpresage.com/products/graphic-t-shirt-nobody-cares-until-you-re-rich-pretty-or-dead-statement-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0530/7586/9859/files/nobodycareswhite.png?v=1765806984",
+  "inStock": true,
+  "publishedAt": "2025-12-15T14:55:30+01:00"
  },
  {
   "id": "divention-rhombus-belt-all-black",
@@ -6053,7 +6053,7 @@
   "title": "COLANI",
   "category": "accessories",
   "gender": "u",
-  "price": 751,
+  "price": 752,
   "compareAt": null,
   "currency": "USD",
   "url": "https://2819jewelry.de/products/colani",
@@ -6123,7 +6123,7 @@
   "title": "COLUMN [VARIATION]",
   "category": "accessories",
   "gender": "u",
-  "price": 751,
+  "price": 752,
   "compareAt": null,
   "currency": "USD",
   "url": "https://2819jewelry.de/products/column-variation-1",
@@ -8368,7 +8368,7 @@
   "currency": "USD",
   "url": "https://scuffers.com/products/new-laurent-grey-knit",
   "image": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_d078b117-386c-4648-ab74-7c432932db2a.jpg?v=1790939414",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-10-13T20:51:37+02:00"
  },
  {
@@ -14682,7 +14682,7 @@
   "currency": "EUR",
   "url": "https://6pmseason.com/products/cuff-jogger-hot-pink",
   "image": "https://cdn.shopify.com/s/files/1/0071/1465/3762/files/21200-8200-M_1_36530ddc-3d82-42c8-a7a1-6182279dac54.jpg?v=1742819860",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-25T15:01:19+01:00"
  },
  {
@@ -20352,7 +20352,7 @@
   "currency": "USD",
   "url": "https://colebuxton.com/products/cb-home-alone-zipped-hoodie-navy-aw26halz290-420",
   "image": "https://cdn.shopify.com/s/files/1/0055/1023/4230/files/291289_Cole_Buxton-03-31826-1.compressed.jpg?v=1796324352",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-12-02T16:44:11+00:00"
  },
  {
@@ -21976,7 +21976,7 @@
   "currency": "USD",
   "url": "https://colebuxton.com/products/cb-star-applique-t-shirt-navy-ss26acbtats320-420",
   "image": "https://cdn.shopify.com/s/files/1/0055/1023/4230/files/290920_Cole_Buxton-02-17669.compressed.jpg?v=1787573762",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-12-01T15:08:57+00:00"
  },
  {
@@ -22004,7 +22004,7 @@
   "currency": "USD",
   "url": "https://colebuxton.com/products/cb-star-applique-zipped-hoodie-navy-ss26acbsazh280-420",
   "image": "https://cdn.shopify.com/s/files/1/0055/1023/4230/files/290920_Cole_Buxton-02-17746.compressed.jpg?v=1787585925",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-12-01T15:08:01+00:00"
  },
  {
@@ -29032,7 +29032,7 @@
   "currency": "EUR",
   "url": "https://eightyfiveclo.com/products/chunky-ribbed-sweater",
   "image": "https://cdn.shopify.com/s/files/1/0603/2529/8376/files/9544-EF-0300-00005-010-RSA-Chunky-Ribbed-Sweater_7.jpg?v=1791473513",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-10-09T15:44:41+02:00"
  },
  {
@@ -29102,7 +29102,7 @@
   "currency": "EUR",
   "url": "https://eightyfiveclo.com/products/reversible-down-puffer-jacket-1",
   "image": "https://cdn.shopify.com/s/files/1/0603/2529/8376/files/9400-EF-0410-00010-005-OLV-Reversible-Down-Puffer-Jacket_9.jpg?v=1791460782",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-10-09T15:44:39+02:00"
  },
  {
@@ -38701,7 +38701,7 @@
   "title": "Leather Aviator Jacket",
   "category": "jacket",
   "gender": "w",
-  "price": 2042,
+  "price": 2043,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/leather-aviator-jacket-261u139-w",
@@ -38743,7 +38743,7 @@
   "title": "Monogram Zip Top",
   "category": "hoodie",
   "gender": "w",
-  "price": 253,
+  "price": 254,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/monogram-zip-top-black-3121w104",
@@ -38771,7 +38771,7 @@
   "title": "Monogram Flared Trousers",
   "category": "pants",
   "gender": "w",
-  "price": 253,
+  "price": 254,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/monogram-flared-trousers-black-3022w322",
@@ -38855,7 +38855,7 @@
   "title": "Warszawa Leather Trousers",
   "category": "pants",
   "gender": "u",
-  "price": 1863,
+  "price": 1864,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/leather-trousers-261u151",
@@ -38883,7 +38883,7 @@
   "title": "Monogram Bandana",
   "category": "accessories",
   "gender": "u",
-  "price": 46,
+  "price": 47,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/monogram-bandana-white-4121a302-conf",
@@ -39037,7 +39037,7 @@
   "title": "Jacquard Monogram Shoulder Bag Mini",
   "category": "accessories",
   "gender": "w",
-  "price": 253,
+  "price": 254,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/jacquard-monogram-shoulder-bag-mini-122a402",
@@ -39149,7 +39149,7 @@
   "title": "Embossed Leather Tina Bag Medium",
   "category": "accessories",
   "gender": "u",
-  "price": 483,
+  "price": 484,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/embossed-leather-tina-bag-medium-270a455",
@@ -39177,7 +39177,7 @@
   "title": "Officer Leather Capri",
   "category": "shorts",
   "gender": "w",
-  "price": 1633,
+  "price": 1634,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/officer-leather-capri-261w152",
@@ -39513,7 +39513,7 @@
   "title": "Leather Aviator Jacket",
   "category": "jacket",
   "gender": "m",
-  "price": 2042,
+  "price": 2043,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/leather-aviator-jacket-261u139",
@@ -39611,7 +39611,7 @@
   "title": "Tartan Button Up Shirt",
   "category": "shirt",
   "gender": "u",
-  "price": 253,
+  "price": 254,
   "compareAt": null,
   "currency": "USD",
   "url": "https://misbhv.com/products/tartan-button-up-shirt-261u127",
@@ -40764,7 +40764,7 @@
   "currency": "USD",
   "url": "https://mkistore.co.uk/products/mki-black-linear-hoody",
   "image": "https://cdn.shopify.com/s/files/1/0356/1943/8727/files/MKI_13_9_24_0272.jpg?v=1727877515",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-09T11:41:18+00:00"
  },
  {
@@ -41618,7 +41618,7 @@
   "currency": "USD",
   "url": "https://mkistore.co.uk/products/mki-white-design-studio-longsleeve",
   "image": "https://cdn.shopify.com/s/files/1/0356/1943/8727/products/MKI_DESIGN_TEAM_LS_WHT_2.jpg?v=1654787012",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-09T11:36:31+00:00"
  },
  {
@@ -41688,7 +41688,7 @@
   "currency": "USD",
   "url": "https://mkistore.co.uk/products/mki-black-design-studio-longsleeve",
   "image": "https://cdn.shopify.com/s/files/1/0356/1943/8727/products/MKI_DESIGN_TEAM_LS_BLK_2.jpg?v=1654787003",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-09T11:36:21+00:00"
  },
  {
@@ -41788,6 +41788,258 @@
   "image": "https://cdn.shopify.com/s/files/1/0356/1943/8727/files/MKI_11_10_247204.jpg?v=1729767724",
   "inStock": true,
   "publishedAt": "2026-11-09T11:35:23+00:00"
+ },
+ {
+  "id": "more-money-more-love-more-money-cardholder-croco-black",
+  "brandId": "more-money-more-love",
+  "title": "MORE MONEY CARDHOLDER CROCO  BLACK",
+  "category": "accessories",
+  "gender": "u",
+  "price": 39.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/more-money-cardholder-croco-black",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/more-money-cardholder-croco-black-front.jpg?v=1796494842",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:07+01:00"
+ },
+ {
+  "id": "more-money-more-love-arctic-camo-beanie",
+  "brandId": "more-money-more-love",
+  "title": "ARCTIC CAMO BEANIE",
+  "category": "cap",
+  "gender": "u",
+  "price": 29.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/arctic-camo-beanie",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/front_0cf42d3c-ef55-4753-b9b7-41c86fbefddd.jpg?v=1794824017",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:06+01:00"
+ },
+ {
+  "id": "more-money-more-love-reversible-camo-puffer-black",
+  "brandId": "more-money-more-love",
+  "title": "REVERSIBLE CAMO PUFFER BLACK",
+  "category": "jacket",
+  "gender": "u",
+  "price": 169.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/reversible-camo-puffer-black",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/reversible-camo-puffer-black-main.jpg?v=1796464437",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:06+01:00"
+ },
+ {
+  "id": "more-money-more-love-slim-fit-longsleeve-black-2-pack",
+  "brandId": "more-money-more-love",
+  "title": "SLIM FIT LONGSLEEVE BLACK (2-PACK)",
+  "category": "tee",
+  "gender": "u",
+  "price": 54.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/slim-fit-longsleeve-black-2-pack",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/893821145.jpg?v=1796552530",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:05+01:00"
+ },
+ {
+  "id": "more-money-more-love-clouds-zip-woodland-camo",
+  "brandId": "more-money-more-love",
+  "title": "CLOUDS ZIP WOODLAND CAMO",
+  "category": "hoodie",
+  "gender": "u",
+  "price": 84.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/clouds-zip-woodland-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/clouds-zip-woodland-camo-front.jpg?v=1796464478",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:04+01:00"
+ },
+ {
+  "id": "more-money-more-love-slim-fit-longsleeve-white-2-pack",
+  "brandId": "more-money-more-love",
+  "title": "SLIM FIT LONGSLEEVE WHITE (2-PACK)",
+  "category": "tee",
+  "gender": "u",
+  "price": 54.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/slim-fit-longsleeve-white-2-pack",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/893821134_9b7c488a-ca57-4f53-ae62-33e7d7338c01.jpg?v=1796552531",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:04+01:00"
+ },
+ {
+  "id": "more-money-more-love-clouds-zip-arctic-camo",
+  "brandId": "more-money-more-love",
+  "title": "CLOUDS ZIP ARCTIC CAMO",
+  "category": "hoodie",
+  "gender": "u",
+  "price": 84.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/clouds-zip-arctic-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/clouds-zip-arctic-camo-front.jpg?v=1796464470",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:03+01:00"
+ },
+ {
+  "id": "more-money-more-love-clouds-jogger-woodland-camo",
+  "brandId": "more-money-more-love",
+  "title": "CLOUDS JOGGER WOODLAND CAMO",
+  "category": "pants",
+  "gender": "u",
+  "price": 69.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/clouds-jogger-woodland-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/clouds-jogger-woodland-camo-front.jpg?v=1796464461",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:02+01:00"
+ },
+ {
+  "id": "more-money-more-love-clouds-jogger-arctic-camo",
+  "brandId": "more-money-more-love",
+  "title": "CLOUDS JOGGER ARCTIC CAMO",
+  "category": "pants",
+  "gender": "u",
+  "price": 69.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/clouds-jogger-arctic-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/clouds-jogger-arctic-camo-front.jpg?v=1796464448",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:02+01:00"
+ },
+ {
+  "id": "more-money-more-love-script-raglan-longsleeve-woodland-camo",
+  "brandId": "more-money-more-love",
+  "title": "SCRIPT RAGLAN LONGSLEEVE WOODLAND CAMO",
+  "category": "tee",
+  "gender": "u",
+  "price": 59.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/script-raglan-longsleeve-woodland-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/script-raglan-longsleeve-woodland-camo-front.jpg?v=1796464553",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:01+01:00"
+ },
+ {
+  "id": "more-money-more-love-script-raglan-longsleeve-arctic-camo",
+  "brandId": "more-money-more-love",
+  "title": "SCRIPT RAGLAN LONGSLEEVE ARCTIC CAMO",
+  "category": "tee",
+  "gender": "u",
+  "price": 59.99,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/script-raglan-longsleeve-arctic-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/script-raglan-longsleeve-arctic-camo-front.jpg?v=1796464527",
+  "inStock": true,
+  "publishedAt": "2026-12-06T11:58:00+01:00"
+ },
+ {
+  "id": "more-money-more-love-reversible-camo-puffer-black-arctic-camo-beanie",
+  "brandId": "more-money-more-love",
+  "title": "REVERSIBLE CAMO PUFFER BLACK + ARCTIC CAMO BEANIE",
+  "category": "jacket",
+  "gender": "u",
+  "price": 184.99,
+  "compareAt": 199.98,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/reversible-camo-puffer-black-arctic-camo-beanie",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/ARCTIC_CAMO_PUFFER_AND_BEANIE.jpg?v=1796549900",
+  "inStock": true,
+  "publishedAt": "2026-12-06T10:28:01+01:00"
+ },
+ {
+  "id": "more-money-more-love-double-slim-fit-longsleeve-2x-2pack",
+  "brandId": "more-money-more-love",
+  "title": "DOUBLE SLIM FIT LONGSLEEVE (2x 2PACK)",
+  "category": "tee",
+  "gender": "u",
+  "price": 99.98,
+  "compareAt": 109.98,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/double-slim-fit-longsleeve-2x-2pack",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/893821143_d36bcaec-a9d0-440c-afc9-9013fd1c58c5.jpg?v=1796552531",
+  "inStock": true,
+  "publishedAt": "2026-12-06T08:56:56+01:00"
+ },
+ {
+  "id": "more-money-more-love-script-raglan-longsleeve-clouds-jogger-arctic-camo",
+  "brandId": "more-money-more-love",
+  "title": "SCRIPT RAGLAN LONGSLEEVE + CLOUDS JOGGER ARCTIC CAMO",
+  "category": "tee",
+  "gender": "u",
+  "price": 119.98,
+  "compareAt": 129.98,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/script-raglan-longsleeve-clouds-jogger-arctic-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/temp_W7uqIMv.jpg?v=1796544327",
+  "inStock": true,
+  "publishedAt": "2026-12-06T08:56:56+01:00"
+ },
+ {
+  "id": "more-money-more-love-script-raglan-longsleeve-clouds-jogger-woodland-camo",
+  "brandId": "more-money-more-love",
+  "title": "SCRIPT RAGLAN LONGSLEEVE +  CLOUDS JOGGER WOODLAND CAMO",
+  "category": "tee",
+  "gender": "u",
+  "price": 119.98,
+  "compareAt": 129.98,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/script-raglan-longsleeve-clouds-jogger-woodland-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/temp_7TWz48O.jpg?v=1796544278",
+  "inStock": true,
+  "publishedAt": "2026-12-06T08:56:56+01:00"
+ },
+ {
+  "id": "more-money-more-love-script-raglan-longsleeve-woodland-arctic-camo",
+  "brandId": "more-money-more-love",
+  "title": "DOUBLE CAMO SCRIPT RAGLAN",
+  "category": "tee",
+  "gender": "u",
+  "price": 104.98,
+  "compareAt": 119.98,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/script-raglan-longsleeve-woodland-arctic-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/temp_YuzFrcQ_7b6f2284-2d5b-4885-8191-e90277966888.jpg?v=1796544069",
+  "inStock": true,
+  "publishedAt": "2026-12-06T08:56:56+01:00"
+ },
+ {
+  "id": "more-money-more-love-clouds-zip-jogger-arctic-camo",
+  "brandId": "more-money-more-love",
+  "title": "CLOUDS ZIP + JOGGER ARCTIC CAMO",
+  "category": "hoodie",
+  "gender": "u",
+  "price": 129.98,
+  "compareAt": 154.98,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/clouds-zip-jogger-arctic-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/CLOUDSARCTICCAMO.jpg?v=1796546572",
+  "inStock": true,
+  "publishedAt": "2026-12-06T08:56:56+01:00"
+ },
+ {
+  "id": "more-money-more-love-clouds-zip-jogger-woodland-camo",
+  "brandId": "more-money-more-love",
+  "title": "CLOUDS ZIP + JOGGER WOODLAND CAMO",
+  "category": "hoodie",
+  "gender": "u",
+  "price": 129.98,
+  "compareAt": 154.98,
+  "currency": "USD",
+  "url": "https://moremoneymorelove.de/products/clouds-zip-jogger-woodland-camo",
+  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/CLOUDSWOODLANDCAMO.jpg?v=1796546304",
+  "inStock": true,
+  "publishedAt": "2026-12-06T08:56:56+01:00"
  },
  {
   "id": "more-money-more-love-motion-runner-2x-slim-fit-tee-3x-the-boxers-black",
@@ -42304,7 +42556,7 @@
   "currency": "USD",
   "url": "https://moremoneymorelove.de/products/more-money-logo-baggy-denim",
   "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/MMD8.jpg?v=1796400965",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-12-04T00:50:30+01:00"
  },
  {
@@ -42626,7 +42878,7 @@
   "currency": "USD",
   "url": "https://moremoneymorelove.de/products/reversible-plaid-puffer-brown",
   "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/main_9884a876-5ece-45d0-bcc6-1e8b703d4f7e.jpg?v=1790253978",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-12-03T15:28:06+01:00"
  },
  {
@@ -43102,7 +43354,7 @@
   "currency": "USD",
   "url": "https://moremoneymorelove.de/products/raw-base-denim-black",
   "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/front_92ec5212-d012-4102-9aed-140453257795.jpg?v=1794504779",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-15T11:58:09+01:00"
  },
  {
@@ -43216,258 +43468,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/front_e2fe75ad-19e9-408d-a3f0-e02692590855.jpg?v=1794504176",
   "inStock": false,
   "publishedAt": "2026-11-15T11:58:03+01:00"
- },
- {
-  "id": "more-money-more-love-knit-puffer-black",
-  "brandId": "more-money-more-love",
-  "title": "KNIT PUFFER BLACK",
-  "category": "jacket",
-  "gender": "u",
-  "price": 149.99,
-  "compareAt": null,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/knit-puffer-black",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/front_59489e94-2929-4bc9-8a3a-4d6722d00d75.jpg?v=1794504472",
-  "inStock": true,
-  "publishedAt": "2026-11-15T11:58:03+01:00"
- },
- {
-  "id": "more-money-more-love-da-big-m-jogger-dark-navy",
-  "brandId": "more-money-more-love",
-  "title": "DA BIG M JOGGER DARK NAVY",
-  "category": "pants",
-  "gender": "u",
-  "price": 69.99,
-  "compareAt": null,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/da-big-m-jogger-dark-navy",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/front_bd907066-4b10-41c8-88a5-be834720aa55.jpg?v=1794475661",
-  "inStock": false,
-  "publishedAt": "2026-11-15T11:58:02+01:00"
- },
- {
-  "id": "more-money-more-love-plaid-phantom-windbreaker-trackpants",
-  "brandId": "more-money-more-love",
-  "title": "PLAID TRACK SET PHANTOM",
-  "category": "jacket",
-  "gender": "u",
-  "price": 159.98,
-  "compareAt": 189.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/plaid-phantom-windbreaker-trackpants",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/WINDBREAKERPHANTOMCOMBO.jpg?v=1794731180",
-  "inStock": true,
-  "publishedAt": "2026-11-15T08:47:16+01:00"
- },
- {
-  "id": "more-money-more-love-reversible-plaid-zip-hoodie-clouds-jogger-black",
-  "brandId": "more-money-more-love",
-  "title": "REVERSIBLE PLAID ZIP HOODIE + CLOUDS JOGGER BLACK",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 159.98,
-  "compareAt": 169.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/reversible-plaid-zip-hoodie-clouds-jogger-black",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/REVERSIBLEPLAIDZIPHOODIEBLACK_CLOUDSJOGGERBLACK.jpg?v=1794731278",
-  "inStock": true,
-  "publishedAt": "2026-11-15T08:47:16+01:00"
- },
- {
-  "id": "more-money-more-love-reversible-plaid-zip-hoodie-clouds-jogger-dark-grey",
-  "brandId": "more-money-more-love",
-  "title": "REVERSIBLE PLAID ZIP HOODIE + CLOUDS JOGGER DARK GREY",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 139.98,
-  "compareAt": 149.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/reversible-plaid-zip-hoodie-clouds-jogger-dark-grey",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/REVERSIBLEPLAIDZIPHOODIE_CLOUDSJOGGERDARKGREY.jpg?v=1794731651",
-  "inStock": true,
-  "publishedAt": "2026-11-15T08:47:16+01:00"
- },
- {
-  "id": "more-money-more-love-knit-zip-jacket-cream-base-denim-light-blue",
-  "brandId": "more-money-more-love",
-  "title": "KNIT ZIP JACKET CREAM + BASE DENIM LIGHT BLUE",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 164.98,
-  "compareAt": 184.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/knit-zip-jacket-cream-base-denim-light-blue",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/NAVY_BASEDENIMLIGHTBLUE.jpg?v=1794731739",
-  "inStock": true,
-  "publishedAt": "2026-11-15T08:47:16+01:00"
- },
- {
-  "id": "more-money-more-love-knit-puffer-raw-base-denim-black",
-  "brandId": "more-money-more-love",
-  "title": "KNIT PUFFER + RAW BASE DENIM BLACK",
-  "category": "jacket",
-  "gender": "u",
-  "price": 214.98,
-  "compareAt": 239.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/knit-puffer-raw-base-denim-black",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/knitpufferblack_RAWBASEDENIMBLACK.jpg?v=1794731844",
-  "inStock": true,
-  "publishedAt": "2026-11-15T08:47:16+01:00"
- },
- {
-  "id": "more-money-more-love-knit-jacket-dark-grey-raw-base-denim-black",
-  "brandId": "more-money-more-love",
-  "title": "KNIT JACKET DARK GREY + RAW BASE DENIM BLACK",
-  "category": "jacket",
-  "gender": "u",
-  "price": 149.98,
-  "compareAt": 169.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/knit-jacket-dark-grey-raw-base-denim-black",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/KNITJACKETDARKGREY_RAWBASEDENIMBLACK.jpg?v=1794729376",
-  "inStock": true,
-  "publishedAt": "2026-11-15T08:47:16+01:00"
- },
- {
-  "id": "more-money-more-love-radiant-cash-zip-dark-grey-open-leg-jogger-dark-grey",
-  "brandId": "more-money-more-love",
-  "title": "RADIANT CASH ZIP DARK GREY + OPEN LEG JOGGER DARK GREY",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 99.98,
-  "compareAt": 104.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/radiant-cash-zip-dark-grey-open-leg-jogger-dark-grey",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/radiant-cash-zip-dark-grey-olj-hero.jpg?v=1794473394",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:39:51+01:00"
- },
- {
-  "id": "more-money-more-love-double-script-raglan-longsleeve",
-  "brandId": "more-money-more-love",
-  "title": "DOUBLE SCRIPT RAGLAN LONGSLEEVE",
-  "category": "tee",
-  "gender": "u",
-  "price": 84.98,
-  "compareAt": 119.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/double-script-raglan-longsleeve",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/temp_JHpHD3S.jpg?v=1794329881",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:26:34+01:00"
- },
- {
-  "id": "more-money-more-love-triple-base-set-mix-match",
-  "brandId": "more-money-more-love",
-  "title": "Triple Reversible Set (Mix & Match)",
-  "category": "tee",
-  "gender": "u",
-  "price": 169.97,
-  "compareAt": 229.97,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/triple-base-set-mix-match",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/temp_mxCTvnA_ccadd927-05b2-4584-9bcd-4012e9c43491.jpg?v=1794328466",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:26:32+01:00"
- },
- {
-  "id": "more-money-more-love-triple-base-set",
-  "brandId": "more-money-more-love",
-  "title": "Triple Base Set (Mix & Match)",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 134.97,
-  "compareAt": 184.97,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/triple-base-set",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/temp_UiuLVgv.jpg?v=1794327822",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:26:30+01:00"
- },
- {
-  "id": "more-money-more-love-double-big-puffer-choose-your-own",
-  "brandId": "more-money-more-love",
-  "title": "DOUBLE BIG PUFFER (CHOOSE YOUR OWN)",
-  "category": "jacket",
-  "gender": "u",
-  "price": 244.98,
-  "compareAt": 299.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/double-big-puffer-choose-your-own",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/17.jpg?v=1790755679",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:24:45+01:00"
- },
- {
-  "id": "more-money-more-love-double-henley-waffle-choose-your-own",
-  "brandId": "more-money-more-love",
-  "title": "DOUBLE HENLEY WAFFLE (CHOOSE YOUR OWN)",
-  "category": "tee",
-  "gender": "u",
-  "price": 84.98,
-  "compareAt": 109.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/double-henley-waffle-choose-your-own",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/DOUBLEHENLEYWAFFLECOMBO.jpg?v=1789867462",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:24:10+01:00"
- },
- {
-  "id": "more-money-more-love-double-reversible-zip-hoodie",
-  "brandId": "more-money-more-love",
-  "title": "DOUBLE REVERSIBLE ZIP HOODIE",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 169.98,
-  "compareAt": 219.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/double-reversible-zip-hoodie",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/byob-3-1copy.jpg?v=1788910644",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:23:15+01:00"
- },
- {
-  "id": "more-money-more-love-double-monogram-longsleeve",
-  "brandId": "more-money-more-love",
-  "title": "DOUBLE MONOGRAM LONGSLEEVE",
-  "category": "tee",
-  "gender": "u",
-  "price": 84.98,
-  "compareAt": 119.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/double-monogram-longsleeve",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/byob-3_273f13c9-aeb6-43c4-b81b-e30cf5db6331.png?v=1788421930",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:23:13+01:00"
- },
- {
-  "id": "more-money-more-love-reversible-plaid-zip-clouds-jogger-navy",
-  "brandId": "more-money-more-love",
-  "title": "REVERSIBLE PLAID ZIP + CLOUDS JOGGER HEATHER GREY (CHOOSE YOUR OWN)",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 134.98,
-  "compareAt": 169.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/reversible-plaid-zip-clouds-jogger-navy",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/HeatherGreyCombo_ReversibleZip.jpg?v=1788686405",
-  "inStock": true,
-  "publishedAt": "2026-11-12T09:22:55+01:00"
- },
- {
-  "id": "more-money-more-love-lost-bond-zip-open-leg-jogger-light-pink",
-  "brandId": "more-money-more-love",
-  "title": "LOST BOND ZIP + OPEN LEG JOGGER LIGHT PINK",
-  "category": "hoodie",
-  "gender": "u",
-  "price": 149.98,
-  "compareAt": 154.98,
-  "currency": "USD",
-  "url": "https://moremoneymorelove.de/products/lost-bond-zip-open-leg-jogger-light-pink",
-  "image": "https://cdn.shopify.com/s/files/1/0511/9541/2635/files/LOSTBONDZIP_OPENLEGJOGGERLIGHTPINK.jpg?v=1794323324",
-  "inStock": true,
-  "publishedAt": "2026-11-10T13:13:17+01:00"
  },
  {
   "id": "named-collective-mystery-sweatpants-1-piece",
@@ -44754,7 +44754,7 @@
   "currency": "USD",
   "url": "https://namedcollective.com/products/blade-velour-sweatpants-pink",
   "image": "https://cdn.shopify.com/s/files/1/0269/0059/4766/files/BLADE_VELOUR_SWEATPANTS_PINK_bcbc2193-612a-46cd-aeae-dc18678d9ad9.jpg?v=1795455288",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-23T18:53:13+00:00"
  },
  {
@@ -45062,7 +45062,7 @@
   "currency": "USD",
   "url": "https://namedcollective.com/products/envy-snakeskin-hotpant-shorts-charcoal",
   "image": "https://cdn.shopify.com/s/files/1/0269/0059/4766/files/ENVY_SNAKE_HOTPANTS_BACK_0140fb34-6593-45ca-aad4-e6533179f11b.jpg?v=1795454984",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-23T14:05:05+00:00"
  },
  {
@@ -45537,7 +45537,7 @@
   "compareAt": null,
   "currency": "EUR",
   "url": "https://nude-project.com/products/carmin-hoodie-black",
-  "image": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/L51_4375.webp?v=1795712088",
+  "image": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/8back_8d303abc-9112-4fef-a4dd-a0903af6c7ab.webp?v=1795715652",
   "inStock": true,
   "publishedAt": "2026-12-01T17:02:41+01:00"
  },
@@ -45776,7 +45776,7 @@
   "currency": "EUR",
   "url": "https://nude-project.com/products/cerise-pants",
   "image": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/1front_d6a5536d-15a2-421a-a82e-2928128d9905.webp?v=1790612534",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-23T21:27:37+01:00"
  },
  {
@@ -45832,7 +45832,7 @@
   "currency": "EUR",
   "url": "https://nude-project.com/products/windbreaker-dakota-brown",
   "image": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/exec-b69cbcfa-cb33-46c3-95fb-7d7333482713.webp?v=1790148211",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-23T21:27:34+01:00"
  },
  {
@@ -47386,7 +47386,7 @@
   "currency": "EUR",
   "url": "https://pegador.com/products/gilmonde-structured-knit-halfzip-sweater-black",
   "image": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-7336-001_Gilmonde-Structured-Knit-Half-Zip-Sweater-Black_-2.jpg?v=1784646885",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-30T15:31:06+01:00"
  },
  {
@@ -47540,7 +47540,7 @@
   "currency": "EUR",
   "url": "https://pegador.com/products/maddalena-super-baggy-jeans-deep-raw-blue",
   "image": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-7420-738_Maddalena-Super-Baggy-Jeans-Deep-Raw-Blue.jpg?v=1784820272",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-29T18:29:21+01:00"
  },
  {
@@ -47554,7 +47554,7 @@
   "currency": "EUR",
   "url": "https://pegador.com/products/signar-heavy-knit-beanie-black-white",
   "image": "https://cdn.shopify.com/s/files/1/0405/6961/files/PGDR-6375-001-004_Signar-Heavy-Knit-Beanie-Black-White_3_22c4d567-3d45-46c7-8203-d01025408fa4.jpg?v=1784728195",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-29T18:29:19+01:00"
  },
  {
@@ -51348,7 +51348,7 @@
   "currency": "USD",
   "url": "https://reternity.de/products/the-signe-suit-pinstripe-grey",
   "image": "https://cdn.shopify.com/s/files/1/0081/7732/0032/files/V9_724f3d4f-65f9-48f0-84da-7d7ab92a2911.jpg?v=1795650736",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-19T11:28:22+01:00"
  },
  {
@@ -52104,7 +52104,7 @@
   "currency": "USD",
   "url": "https://reternity.de/products/tailored-baggy-pants-pinstripe-grey",
   "image": "https://cdn.shopify.com/s/files/1/0081/7732/0032/files/F_1006266030_TAILORED_BAGGY_PANTS_PINSTRIPE_GREY.jpg?v=1783678150",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-07-10T18:32:48+02:00"
  },
  {
@@ -52986,7 +52986,7 @@
   "currency": "EUR",
   "url": "https://trendtvision.com/products/olympic-tee-blue-1",
   "image": "https://cdn.shopify.com/s/files/1/0551/9369/8481/files/9.136548_jpg.webp?v=1791378657",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-10-06T13:34:44+02:00"
  },
  {
@@ -53084,7 +53084,7 @@
   "currency": "EUR",
   "url": "https://trendtvision.com/products/reversible-camo-zip-hoodie-stone",
   "image": "https://cdn.shopify.com/s/files/1/0551/9369/8481/files/rev.-Camo-Zip-Hoodies.gif?v=1791299939",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-10-06T13:34:33+02:00"
  },
  {
@@ -54246,7 +54246,7 @@
   "currency": "EUR",
   "url": "https://wrstbhvr.com/products/studio-v14-hoodie-1",
   "image": "https://cdn.shopify.com/s/files/1/0967/3798/4844/files/U2026TT_3692_3005_c3865f85-57c8-402a-a77f-29ea657b4f3c.jpg?v=1796055683",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-30T17:39:08+01:00"
  },
  {
@@ -54260,7 +54260,7 @@
   "currency": "EUR",
   "url": "https://wrstbhvr.com/products/studio-v14-hoodie",
   "image": "https://cdn.shopify.com/s/files/1/0967/3798/4844/files/U2026TT_3692_3005_9.jpg?v=1796055683",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-30T17:39:07+01:00"
  },
  {
@@ -54274,7 +54274,7 @@
   "currency": "EUR",
   "url": "https://wrstbhvr.com/products/garen-scarf-3",
   "image": "https://cdn.shopify.com/s/files/1/0967/3798/4844/files/U9726AL_3616_7033.jpg?v=1796055748",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-30T17:39:06+01:00"
  },
  {
@@ -54288,7 +54288,7 @@
   "currency": "EUR",
   "url": "https://wrstbhvr.com/products/garen-scarf-2",
   "image": "https://cdn.shopify.com/s/files/1/0967/3798/4844/files/U9726AL_3616_7033_9.jpg?v=1796055747",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-30T17:39:05+01:00"
  },
  {
@@ -54316,7 +54316,7 @@
   "currency": "EUR",
   "url": "https://wrstbhvr.com/products/amber-high-rise-body",
   "image": "https://cdn.shopify.com/s/files/1/0967/3798/4844/files/W6526SB_3641_9021_9.jpg?v=1796055715",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-30T17:39:03+01:00"
  },
  {
@@ -57218,20 +57218,6 @@
   "publishedAt": "2026-07-23T11:07:14-04:00"
  },
  {
-  "id": "riot-division-coleoptera-pants-gen-1-rd-clptrp_gen-1-khaki",
-  "brandId": "riot-division",
-  "title": "Coleoptera Pants GEN.1 RD-CLPTRP_GEN.1 KHAKI",
-  "category": "pants",
-  "gender": "u",
-  "price": 350,
-  "compareAt": null,
-  "currency": "USD",
-  "url": "https://riotdivision.tech/products/coleoptera-pants-gen-1-rd-clptrp_gen-1-khaki",
-  "image": "https://cdn.shopify.com/s/files/1/0071/9142/9204/files/01_06310c95-6c69-4c76-80c8-c7ed1ce82a8e.jpg?v=1783432715",
-  "inStock": false,
-  "publishedAt": "2026-07-20T11:27:01-04:00"
- },
- {
   "id": "riot-division-coleoptera-backpack-gen-1-rd-clptrbp_gen-1-khaki",
   "brandId": "riot-division",
   "title": "Coleoptera Backpack Gen.1 RD-CLPTRBP_GEN.1 KHAKI",
@@ -57412,6 +57398,20 @@
   "image": "https://cdn.shopify.com/s/files/1/0071/9142/9204/files/1_8e937a29-d2ad-4f27-8ca6-22ed66a571fc.jpg?v=1781882769",
   "inStock": true,
   "publishedAt": "2026-06-19T12:03:00-04:00"
+ },
+ {
+  "id": "riot-division-wide-descent-cargo-pants-gen-1-rd-wdcp_gen-1-ss26-black",
+  "brandId": "riot-division",
+  "title": "Wide Descent Cargo Pants Gen.1 RD-WDCP_GEN.1 (SS26) BLACK",
+  "category": "pants",
+  "gender": "u",
+  "price": 250,
+  "compareAt": null,
+  "currency": "USD",
+  "url": "https://riotdivision.tech/products/wide-descent-cargo-pants-gen-1-rd-wdcp_gen-1-ss26-black",
+  "image": "https://cdn.shopify.com/s/files/1/0071/9142/9204/files/1_3e4d5b7b-cc91-4d98-82a1-e3b166483237.jpg?v=1781608633",
+  "inStock": true,
+  "publishedAt": "2026-06-16T07:02:21-04:00"
  },
  {
   "id": "ksenia-schnaider-knitted-cherry-longsleeve",
@@ -62044,7 +62044,7 @@
   "currency": "GBP",
   "url": "https://uk.representclo.com/products/247-training-pant-jet-black",
   "image": "https://cdn.shopify.com/s/files/1/0181/2235/files/sbii_5JefW3sNOQZYLpsNwTNoJga0gELcUx86_ZIVy4.jpg?v=1710347513",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-11-19T15:11:43+00:00"
  },
  {
@@ -65814,6 +65814,20 @@
   "publishedAt": "2026-09-02T09:49:22+02:00"
  },
  {
+  "id": "patta-patta-x-converse-chuck-70-hi-black-jolly-green",
+  "brandId": "patta",
+  "title": "Patta x Converse Chuck 70 Hi (Black/Jolly Green)",
+  "category": "shoes",
+  "gender": "u",
+  "price": 98,
+  "compareAt": null,
+  "currency": "EUR",
+  "url": "https://patta.nl/products/patta-x-converse-chuck-70-hi-black-jolly-green",
+  "image": "https://cdn.shopify.com/s/files/1/0018/7793/4115/files/patta-x-converse-chuck-70-hi-blackjolly-greenpatta-x-converse-chuck-70-hi-blackjolly-greenfootwearpatta-x-conversepatta-1775934.jpg?v=1757687564",
+  "inStock": true,
+  "publishedAt": "2026-12-06T13:07:37+01:00"
+ },
+ {
   "id": "patta-patta-x-alpha-industries-ma-1-milano-jacket-vintage-green-olvine",
   "brandId": "patta",
   "title": "Patta x Alpha Industries MA-1 Milano Jacket (Vintage Green/Olvine)",
@@ -67478,20 +67492,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0018/7793/4115/files/Iv7509-0018.jpg?v=1792225215",
   "inStock": true,
   "publishedAt": "2026-10-17T10:20:01+02:00"
- },
- {
-  "id": "patta-jordan-x-union-x-fragment-air-ls-jersey-black-ivory",
-  "brandId": "patta",
-  "title": "Jordan x Union x Fragment ''AIR'' LS Jersey (Black/Ivory)",
-  "category": "tee",
-  "gender": "u",
-  "price": 120,
-  "compareAt": null,
-  "currency": "EUR",
-  "url": "https://patta.nl/products/jordan-x-union-x-fragment-air-ls-jersey-black-ivory",
-  "image": "https://cdn.shopify.com/s/files/1/0018/7793/4115/files/AURORA_IM6560-010_PHSYM001-2000.png?v=1772274878",
-  "inStock": false,
-  "publishedAt": "2026-10-17T02:10:11+02:00"
  },
  {
   "id": "the-new-originals-emblem-waffle-longsleeve-camo-print",
@@ -74223,7 +74223,7 @@
   "compareAt": null,
   "currency": "UAH",
   "url": "https://swoyachovskiy.com/products/black-hoodie-with-white-reflective-logo",
-  "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/hoodie-white-logo-front_3b59d599-f586-4b5e-a346-9f2214a97784.png?v=1796477368",
+  "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/hoodie-white-logo-front_f79050a5-bfd6-4d8f-9ad1-563cb536ce7e.png?v=1796485527",
   "inStock": true,
   "publishedAt": "2026-12-04T11:30:17-05:00"
  },
@@ -74237,7 +74237,7 @@
   "compareAt": null,
   "currency": "UAH",
   "url": "https://swoyachovskiy.com/products/hoodie-with-red-reflective-logo",
-  "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/hoodie-red-logo-front_006dc6b5-0c32-49fb-8edf-960e753fb97d.png?v=1796477501",
+  "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/hoodie-red-logo-front_7774fb9c-1fb2-46ea-b36c-e1bbfa583017.png?v=1796485438",
   "inStock": true,
   "publishedAt": "2026-12-04T11:28:15-05:00"
  },
@@ -74251,7 +74251,7 @@
   "compareAt": null,
   "currency": "UAH",
   "url": "https://swoyachovskiy.com/products/wnr-distressed-jeans",
-  "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/wnr-jeans-front_035b7bcb-127b-48d9-ad45-41352753dd58.png?v=1796477459",
+  "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/wnr-jeans-front_6de37a63-c8df-4fac-b510-d32d90b15601.png?v=1796485396",
   "inStock": true,
   "publishedAt": "2026-12-04T11:02:28-05:00"
  },
@@ -74265,7 +74265,7 @@
   "compareAt": null,
   "currency": "UAH",
   "url": "https://swoyachovskiy.com/products/hoodie-with-reflective-logo",
-  "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/hoodie-black-logo-front_cc1461e8-beaa-4bc0-b770-1eb769e8b4ed.png?v=1796477530",
+  "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/hoodie-black-logo-front_85247e26-48d9-42de-b2bb-5cc6f6abc270.png?v=1796485306",
   "inStock": true,
   "publishedAt": "2026-12-04T10:45:17-05:00"
  },
@@ -74308,7 +74308,7 @@
   "currency": "UAH",
   "url": "https://swoyachovskiy.com/products/baggy-pants-with-reflective-logo",
   "image": "https://cdn.shopify.com/s/files/1/0975/7710/7784/files/13.png?v=1790941884",
-  "inStock": true,
+  "inStock": false,
   "publishedAt": "2026-10-21T11:01:02-04:00"
  },
  {
