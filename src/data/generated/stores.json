@@ -5426,7 +5426,8 @@
    "XK",
    "YT"
   ],
-  "returnDays": 14
+  "returnDays": 14,
+  "priced": "USD"
  },
  "named-collective": {
   "name": "NAMED COLLECTIVE®",
