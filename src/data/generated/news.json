@@ -3,7 +3,7 @@
   "id": "nofaith-studios-sale-2026-12",
   "brandId": "nofaith-studios",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −49%",
    "ru": "Скидки до −49%",
@@ -23,7 +23,7 @@
   "id": "society-de-nobodies-sale-2026-12",
   "brandId": "society-de-nobodies",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -43,7 +43,7 @@
   "id": "divention-sale-2026-12",
   "brandId": "divention",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −63%",
    "ru": "Скидки до −63%",
@@ -63,7 +63,7 @@
   "id": "racer-worldwide-sale-2026-12",
   "brandId": "racer-worldwide",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −65%",
    "ru": "Скидки до −65%",
@@ -83,7 +83,7 @@
   "id": "lomalab-sale-2026-12",
   "brandId": "lomalab",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −29%",
    "ru": "Скидки до −29%",
@@ -103,7 +103,7 @@
   "id": "arte-antwerp-sale-2026-12",
   "brandId": "arte-antwerp",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −40%",
    "ru": "Скидки до −40%",
@@ -123,11 +123,11 @@
   "id": "dont-waste-culture-sale-2026-12",
   "brandId": "dont-waste-culture",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
-   "en": "Sale: up to −50%",
-   "ru": "Скидки до −50%",
-   "uk": "Знижки до −50%"
+   "en": "Sale: up to −51%",
+   "ru": "Скидки до −51%",
+   "uk": "Знижки до −51%"
   },
   "summary": {
    "en": "101 items discounted.",
@@ -136,14 +136,14 @@
   },
   "source": {
    "kind": "shopify",
-   "url": "https://dontwasteculture.com/products/natsura-white"
+   "url": "https://dontwasteculture.com/products/rhonwen-stone-wash"
   }
  },
  {
   "id": "edmmond-studios-sale-2026-12",
   "brandId": "edmmond-studios",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −20%",
    "ru": "Скидки до −20%",
@@ -163,7 +163,7 @@
   "id": "garment-workshop-sale-2026-12",
   "brandId": "garment-workshop",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −59%",
    "ru": "Скидки до −59%",
@@ -183,7 +183,7 @@
   "id": "grimey-sale-2026-12",
   "brandId": "grimey",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −78%",
    "ru": "Скидки до −78%",
@@ -203,7 +203,7 @@
   "id": "kaotiko-sale-2026-12",
   "brandId": "kaotiko",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −55%",
    "ru": "Скидки до −55%",
@@ -223,7 +223,7 @@
   "id": "low-lights-studios-sale-2026-12",
   "brandId": "low-lights-studios",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −78%",
    "ru": "Скидки до −78%",
@@ -243,7 +243,7 @@
   "id": "mki-miyuki-zoku-sale-2026-12",
   "brandId": "mki-miyuki-zoku",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −33%",
    "ru": "Скидки до −33%",
@@ -263,7 +263,7 @@
   "id": "more-money-more-love-sale-2026-12",
   "brandId": "more-money-more-love",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −70%",
    "ru": "Скидки до −70%",
@@ -283,7 +283,7 @@
   "id": "reternity-sale-2026-12",
   "brandId": "reternity",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −70%",
    "ru": "Скидки до −70%",
@@ -296,14 +296,14 @@
   },
   "source": {
    "kind": "shopify",
-   "url": "https://reternity.de/products/band-of-process-dad-cap-corduroy-black"
+   "url": "https://reternity.de/products/atelier-beanie-black"
   }
  },
  {
   "id": "trendt-vision-sale-2026-12",
   "brandId": "trendt-vision",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -323,7 +323,7 @@
   "id": "wrstbhvr-sale-2026-12",
   "brandId": "wrstbhvr",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -343,7 +343,7 @@
   "id": "riot-division-sale-2026-12",
   "brandId": "riot-division",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −60%",
    "ru": "Скидки до −60%",
@@ -363,7 +363,7 @@
   "id": "ksenia-schnaider-sale-2026-12",
   "brandId": "ksenia-schnaider",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −79%",
    "ru": "Скидки до −79%",
@@ -383,7 +383,7 @@
   "id": "filling-pieces-sale-2026-12",
   "brandId": "filling-pieces",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −53%",
    "ru": "Скидки до −53%",
@@ -403,7 +403,7 @@
   "id": "the-new-originals-sale-2026-12",
   "brandId": "the-new-originals",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −80%",
    "ru": "Скидки до −80%",
@@ -423,27 +423,27 @@
   "id": "polar-skate-co-sale-2026-12",
   "brandId": "polar-skate-co",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −67%",
    "ru": "Скидки до −67%",
    "uk": "Знижки до −67%"
   },
   "summary": {
-   "en": "39 items discounted.",
-   "ru": "39 вещей со скидкой.",
-   "uk": "39 речей зі знижкою."
+   "en": "44 items discounted.",
+   "ru": "44 вещи со скидкой.",
+   "uk": "44 речі зі знижкою."
   },
   "source": {
    "kind": "shopify",
-   "url": "https://polarskateco.com/products/football-scarf-squares-green-brown"
+   "url": "https://polarskateco.com/products/nick-boserio-cut-out-blue"
   }
  },
  {
   "id": "soulland-sale-2026-12",
   "brandId": "soulland",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −80%",
    "ru": "Скидки до −80%",
@@ -463,7 +463,7 @@
   "id": "vicinity-sale-2026-12",
   "brandId": "vicinity",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −41%",
    "ru": "Скидки до −41%",
@@ -483,7 +483,7 @@
   "id": "misbhv-sale-2026-12",
   "brandId": "misbhv",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -503,7 +503,7 @@
   "id": "patta-sale-2026-12",
   "brandId": "patta",
   "type": "sale",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": {
    "en": "Sale: up to −25%",
    "ru": "Скидки до −25%",
@@ -517,6 +517,46 @@
   "source": {
    "kind": "shopify",
    "url": "https://patta.nl/products/patta-x-joe-freshgoods-football-top-orange"
+  }
+ },
+ {
+  "id": "reternity-drop-2026-12-13",
+  "brandId": "reternity",
+  "type": "drop",
+  "date": "2026-12-13",
+  "title": {
+   "en": "New in store: 4",
+   "ru": "Новинки в магазине: 4",
+   "uk": "Новинки в магазині: 4"
+  },
+  "summary": {
+   "en": "New in: ATELIER BEANIE - BLACK, L’ATELIER LINE BEANIE - GREY, DOUBLE SLEEVE BUTTON SHIRT - WHITE/GREY…",
+   "ru": "Новинки: ATELIER BEANIE - BLACK, L’ATELIER LINE BEANIE - GREY, DOUBLE SLEEVE BUTTON SHIRT - WHITE/GREY…",
+   "uk": "Новинки: ATELIER BEANIE - BLACK, L’ATELIER LINE BEANIE - GREY, DOUBLE SLEEVE BUTTON SHIRT - WHITE/GREY…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://reternity.de/products/atelier-beanie-black"
+  }
+ },
+ {
+  "id": "polar-skate-co-drop-2026-12-13",
+  "brandId": "polar-skate-co",
+  "type": "drop",
+  "date": "2026-12-13",
+  "title": {
+   "en": "New in store: 36",
+   "ru": "Новинки в магазине: 36",
+   "uk": "Новинки в магазині: 36"
+  },
+  "summary": {
+   "en": "New in: Deck | Nick Boserio - Cut Out - Blue, Deck | Team | No Complies Forever - Green, Deck | Dane Brady - Mopping - White…",
+   "ru": "Новинки: Deck | Nick Boserio - Cut Out - Blue, Deck | Team | No Complies Forever - Green, Deck | Dane Brady - Mopping - White…",
+   "uk": "Новинки: Deck | Nick Boserio - Cut Out - Blue, Deck | Team | No Complies Forever - Green, Deck | Dane Brady - Mopping - White…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://polarskateco.com/products/nick-boserio-cut-out-blue"
   }
  },
  {
@@ -545,9 +585,9 @@
   "type": "drop",
   "date": "2026-12-12",
   "title": {
-   "en": "New in store: 28",
-   "ru": "Новинки в магазине: 28",
-   "uk": "Новинки в магазині: 28"
+   "en": "New in store: 26",
+   "ru": "Новинки в магазине: 26",
+   "uk": "Новинки в магазині: 26"
   },
   "summary": {
    "en": "New in: Magnetic Belt RD-MB (FW26) KHAKI, Magnetic Belt RD-MB (FW26) BROWN, Magnetic Belt RD-MB (FW26) BLACK…",
@@ -625,14 +665,14 @@
   "type": "drop",
   "date": "2026-12-11",
   "title": {
-   "en": "New in store: 42",
-   "ru": "Новинки в магазине: 42",
-   "uk": "Новинки в магазині: 42"
+   "en": "New in store: 40",
+   "ru": "Новинки в магазине: 40",
+   "uk": "Новинки в магазині: 40"
   },
   "summary": {
-   "en": "New in: Rhonwen | Stone Wash, Ator Longsleeve | Black, Gale Hoodie | Khaki…",
-   "ru": "Новинки: Rhonwen | Stone Wash, Ator Longsleeve | Black, Gale Hoodie | Khaki…",
-   "uk": "Новинки: Rhonwen | Stone Wash, Ator Longsleeve | Black, Gale Hoodie | Khaki…"
+   "en": "New in: Rhonwen | Stone Wash, Ator Longsleeve | Black, Emrys | Stone…",
+   "ru": "Новинки: Rhonwen | Stone Wash, Ator Longsleeve | Black, Emrys | Stone…",
+   "uk": "Новинки: Rhonwen | Stone Wash, Ator Longsleeve | Black, Emrys | Stone…"
   },
   "source": {
    "kind": "shopify",
@@ -1045,9 +1085,9 @@
   "type": "drop",
   "date": "2026-12-10",
   "title": {
-   "en": "New in store: 36",
-   "ru": "Новинки в магазине: 36",
-   "uk": "Новинки в магазині: 36"
+   "en": "New in store: 33",
+   "ru": "Новинки в магазине: 33",
+   "uk": "Новинки в магазині: 33"
   },
   "summary": {
    "en": "New in: Signar Heavy Knit Beanie Beige, Jerez Oversized Longsleeve Dark Red, Bitola Oversized Hoodie Black…",
