@@ -3,7 +3,7 @@
   "id": "nofaith-studios-sale-2026-12",
   "brandId": "nofaith-studios",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −49%",
    "ru": "Скидки до −49%",
@@ -23,7 +23,7 @@
   "id": "society-de-nobodies-sale-2026-12",
   "brandId": "society-de-nobodies",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -43,7 +43,7 @@
   "id": "divention-sale-2026-12",
   "brandId": "divention",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −63%",
    "ru": "Скидки до −63%",
@@ -63,7 +63,7 @@
   "id": "racer-worldwide-sale-2026-12",
   "brandId": "racer-worldwide",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −65%",
    "ru": "Скидки до −65%",
@@ -83,7 +83,7 @@
   "id": "lomalab-sale-2026-12",
   "brandId": "lomalab",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −29%",
    "ru": "Скидки до −29%",
@@ -103,16 +103,16 @@
   "id": "arte-antwerp-sale-2026-12",
   "brandId": "arte-antwerp",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −40%",
    "ru": "Скидки до −40%",
    "uk": "Знижки до −40%"
   },
   "summary": {
-   "en": "83 items discounted.",
-   "ru": "83 вещи со скидкой.",
-   "uk": "83 речі зі знижкою."
+   "en": "82 items discounted.",
+   "ru": "82 вещи со скидкой.",
+   "uk": "82 речі зі знижкою."
   },
   "source": {
    "kind": "shopify",
@@ -123,16 +123,16 @@
   "id": "dont-waste-culture-sale-2026-12",
   "brandId": "dont-waste-culture",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
-   "en": "Sale: up to −51%",
-   "ru": "Скидки до −51%",
-   "uk": "Знижки до −51%"
+   "en": "Sale: up to −50%",
+   "ru": "Скидки до −50%",
+   "uk": "Знижки до −50%"
   },
   "summary": {
-   "en": "101 items discounted.",
-   "ru": "101 вещь со скидкой.",
-   "uk": "101 річ зі знижкою."
+   "en": "99 items discounted.",
+   "ru": "99 вещей со скидкой.",
+   "uk": "99 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
@@ -143,7 +143,7 @@
   "id": "edmmond-studios-sale-2026-12",
   "brandId": "edmmond-studios",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −20%",
    "ru": "Скидки до −20%",
@@ -163,7 +163,7 @@
   "id": "garment-workshop-sale-2026-12",
   "brandId": "garment-workshop",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −59%",
    "ru": "Скидки до −59%",
@@ -183,7 +183,7 @@
   "id": "grimey-sale-2026-12",
   "brandId": "grimey",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −78%",
    "ru": "Скидки до −78%",
@@ -203,16 +203,16 @@
   "id": "kaotiko-sale-2026-12",
   "brandId": "kaotiko",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
-   "en": "Sale: up to −55%",
-   "ru": "Скидки до −55%",
-   "uk": "Знижки до −55%"
+   "en": "Sale: up to −50%",
+   "ru": "Скидки до −50%",
+   "uk": "Знижки до −50%"
   },
   "summary": {
-   "en": "18 items discounted.",
-   "ru": "18 вещей со скидкой.",
-   "uk": "18 речей зі знижкою."
+   "en": "16 items discounted.",
+   "ru": "16 вещей со скидкой.",
+   "uk": "16 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
@@ -223,7 +223,7 @@
   "id": "low-lights-studios-sale-2026-12",
   "brandId": "low-lights-studios",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −78%",
    "ru": "Скидки до −78%",
@@ -243,7 +243,7 @@
   "id": "mki-miyuki-zoku-sale-2026-12",
   "brandId": "mki-miyuki-zoku",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −33%",
    "ru": "Скидки до −33%",
@@ -263,7 +263,7 @@
   "id": "more-money-more-love-sale-2026-12",
   "brandId": "more-money-more-love",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −70%",
    "ru": "Скидки до −70%",
@@ -283,7 +283,7 @@
   "id": "reternity-sale-2026-12",
   "brandId": "reternity",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −70%",
    "ru": "Скидки до −70%",
@@ -303,7 +303,7 @@
   "id": "trendt-vision-sale-2026-12",
   "brandId": "trendt-vision",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -323,7 +323,7 @@
   "id": "wrstbhvr-sale-2026-12",
   "brandId": "wrstbhvr",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -343,7 +343,7 @@
   "id": "riot-division-sale-2026-12",
   "brandId": "riot-division",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −60%",
    "ru": "Скидки до −60%",
@@ -363,7 +363,7 @@
   "id": "ksenia-schnaider-sale-2026-12",
   "brandId": "ksenia-schnaider",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −79%",
    "ru": "Скидки до −79%",
@@ -383,7 +383,7 @@
   "id": "filling-pieces-sale-2026-12",
   "brandId": "filling-pieces",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −53%",
    "ru": "Скидки до −53%",
@@ -403,7 +403,7 @@
   "id": "the-new-originals-sale-2026-12",
   "brandId": "the-new-originals",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −80%",
    "ru": "Скидки до −80%",
@@ -423,7 +423,7 @@
   "id": "polar-skate-co-sale-2026-12",
   "brandId": "polar-skate-co",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −67%",
    "ru": "Скидки до −67%",
@@ -443,7 +443,7 @@
   "id": "soulland-sale-2026-12",
   "brandId": "soulland",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −80%",
    "ru": "Скидки до −80%",
@@ -463,7 +463,7 @@
   "id": "vicinity-sale-2026-12",
   "brandId": "vicinity",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
    "en": "Sale: up to −41%",
    "ru": "Скидки до −41%",
@@ -483,11 +483,11 @@
   "id": "misbhv-sale-2026-12",
   "brandId": "misbhv",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
-   "en": "Sale: up to −50%",
-   "ru": "Скидки до −50%",
-   "uk": "Знижки до −50%"
+   "en": "Sale: up to −49%",
+   "ru": "Скидки до −49%",
+   "uk": "Знижки до −49%"
   },
   "summary": {
    "en": "120 items discounted.",
@@ -503,20 +503,220 @@
   "id": "patta-sale-2026-12",
   "brandId": "patta",
   "type": "sale",
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": {
-   "en": "Sale: up to −25%",
-   "ru": "Скидки до −25%",
-   "uk": "Знижки до −25%"
+   "en": "Sale: up to −23%",
+   "ru": "Скидки до −23%",
+   "uk": "Знижки до −23%"
   },
   "summary": {
-   "en": "13 items discounted.",
-   "ru": "13 вещей со скидкой.",
-   "uk": "13 речей зі знижкою."
+   "en": "12 items discounted.",
+   "ru": "12 вещей со скидкой.",
+   "uk": "12 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
    "url": "https://patta.nl/products/patta-x-joe-freshgoods-football-top-orange"
+  }
+ },
+ {
+  "id": "jaded-london-drop-2026-12-14",
+  "brandId": "jaded-london",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 15",
+   "ru": "Новинки в магазине: 15",
+   "uk": "Новинки в магазині: 15"
+  },
+  "summary": {
+   "en": "New in: Satine Hand-Beaded Mini Dress in Blue, White Mist Short Sleeve V Neck Top, Fioretta Studded Lace Vest Top in Black…",
+   "ru": "Новинки: Satine Hand-Beaded Mini Dress in Blue, White Mist Short Sleeve V Neck Top, Fioretta Studded Lace Vest Top in Black…",
+   "uk": "Новинки: Satine Hand-Beaded Mini Dress in Blue, White Mist Short Sleeve V Neck Top, Fioretta Studded Lace Vest Top in Black…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://jadedman.com/products/satine-hand-beaded-mini-dress-blue"
+  }
+ },
+ {
+  "id": "arte-antwerp-drop-2026-12-14",
+  "brandId": "arte-antwerp",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 2",
+   "ru": "Новинки в магазине: 2",
+   "uk": "Новинки в магазині: 2"
+  },
+  "summary": {
+   "en": "New in: Arte 10 Years Anniversary Book, Alex Antwerp - black/white",
+   "ru": "Новинки: Arte 10 Years Anniversary Book, Alex Antwerp - black/white",
+   "uk": "Новинки: Arte 10 Years Anniversary Book, Alex Antwerp - black/white"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://arte-antwerp.com/products/arte-10-years-multi"
+  }
+ },
+ {
+  "id": "dont-waste-culture-drop-2026-12-14",
+  "brandId": "dont-waste-culture",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 41",
+   "ru": "Новинки в магазине: 41",
+   "uk": "Новинки в магазині: 41"
+  },
+  "summary": {
+   "en": "New in: Ori Longsleeve | Off-White, Ulora Smart Pantalon | Dark Grey, Rhonwen | Stone Wash…",
+   "ru": "Новинки: Ori Longsleeve | Off-White, Ulora Smart Pantalon | Dark Grey, Rhonwen | Stone Wash…",
+   "uk": "Новинки: Ori Longsleeve | Off-White, Ulora Smart Pantalon | Dark Grey, Rhonwen | Stone Wash…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://dontwasteculture.com/products/ori-off-white"
+  }
+ },
+ {
+  "id": "drole-de-monsieur-drop-2026-12-14",
+  "brandId": "drole-de-monsieur",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 64",
+   "ru": "Новинки в магазине: 64",
+   "uk": "Новинки в магазині: 64"
+  },
+  "summary": {
+   "en": "New in: Drôle Beret, D Miroir Trackpant, Le Trench…",
+   "ru": "Новинки: Drôle Beret, D Miroir Trackpant, Le Trench…",
+   "uk": "Новинки: Drôle Beret, D Miroir Trackpant, Le Trench…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://droledemonsieur.com/products/le-beret-drole-2"
+  }
+ },
+ {
+  "id": "edmmond-studios-drop-2026-12-14",
+  "brandId": "edmmond-studios",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 1",
+   "ru": "Новинки в магазине: 1",
+   "uk": "Новинки в магазині: 1"
+  },
+  "summary": {
+   "en": "New in: DUCK ASHTRAY",
+   "ru": "Новинки: DUCK ASHTRAY",
+   "uk": "Новинки: DUCK ASHTRAY"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://edmmond.com/products/duck-ashtray"
+  }
+ },
+ {
+  "id": "kaotiko-drop-2026-12-14",
+  "brandId": "kaotiko",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 11",
+   "ru": "Новинки в магазине: 11",
+   "uk": "Новинки в магазині: 11"
+  },
+  "summary": {
+   "en": "New in: Camiseta Lennox Navy/Rain, Camiseta Cupid Bad Romance Ivory, Zapato Kaotiko Wallabee Leopard…",
+   "ru": "Новинки: Camiseta Lennox Navy/Rain, Camiseta Cupid Bad Romance Ivory, Zapato Kaotiko Wallabee Leopard…",
+   "uk": "Новинки: Camiseta Lennox Navy/Rain, Camiseta Cupid Bad Romance Ivory, Zapato Kaotiko Wallabee Leopard…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://kaotikobcn.com/products/s-s-lennox-navy-rain-ivory"
+  }
+ },
+ {
+  "id": "named-collective-drop-2026-12-14",
+  "brandId": "named-collective",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 34",
+   "ru": "Новинки в магазине: 34",
+   "uk": "Новинки в магазині: 34"
+  },
+  "summary": {
+   "en": "New in: BLIZZARD MICRO HOTPANT SHORTS WHITE, TRANCE RHINESTONE MINI DRESS BLACK, TRANCE RHINESTONE HOTPANT SHORTS BLACK…",
+   "ru": "Новинки: BLIZZARD MICRO HOTPANT SHORTS WHITE, TRANCE RHINESTONE MINI DRESS BLACK, TRANCE RHINESTONE HOTPANT SHORTS BLACK…",
+   "uk": "Новинки: BLIZZARD MICRO HOTPANT SHORTS WHITE, TRANCE RHINESTONE MINI DRESS BLACK, TRANCE RHINESTONE HOTPANT SHORTS BLACK…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://namedcollective.com/products/blizzard-micro-hotpant-shorts-white"
+  }
+ },
+ {
+  "id": "riot-division-drop-2026-12-14",
+  "brandId": "riot-division",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 26",
+   "ru": "Новинки в магазине: 26",
+   "uk": "Новинки в магазині: 26"
+  },
+  "summary": {
+   "en": "New in: Rolled Logo T-Shirt RD-RLTS BLACK, Magnetic Belt RD-MB (FW26) KHAKI, Magnetic Belt RD-MB (FW26) BROWN…",
+   "ru": "Новинки: Rolled Logo T-Shirt RD-RLTS BLACK, Magnetic Belt RD-MB (FW26) KHAKI, Magnetic Belt RD-MB (FW26) BROWN…",
+   "uk": "Новинки: Rolled Logo T-Shirt RD-RLTS BLACK, Magnetic Belt RD-MB (FW26) KHAKI, Magnetic Belt RD-MB (FW26) BROWN…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://riotdivision.tech/products/rolled-logo-t-shirt-rd-rlts-black"
+  }
+ },
+ {
+  "id": "olaf-hussein-drop-2026-12-14",
+  "brandId": "olaf-hussein",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 57",
+   "ru": "Новинки в магазине: 57",
+   "uk": "Новинки в магазині: 57"
+  },
+  "summary": {
+   "en": "New in: OLAF STORE TOTE BAG | WHITE, OLAF TOTE BAG | BEIGE, OLAF SLIM ELASTICATED TROUSER | BLACK…",
+   "ru": "Новинки: OLAF STORE TOTE BAG | WHITE, OLAF TOTE BAG | BEIGE, OLAF SLIM ELASTICATED TROUSER | BLACK…",
+   "uk": "Новинки: OLAF STORE TOTE BAG | WHITE, OLAF TOTE BAG | BEIGE, OLAF SLIM ELASTICATED TROUSER | BLACK…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://olafhussein.com/products/olaf-store-tote-bag-white"
+  }
+ },
+ {
+  "id": "patta-drop-2026-12-14",
+  "brandId": "patta",
+  "type": "drop",
+  "date": "2026-12-14",
+  "title": {
+   "en": "New in store: 82",
+   "ru": "Новинки в магазине: 82",
+   "uk": "Новинки в магазині: 82"
+  },
+  "summary": {
+   "en": "New in: Patta Travel Pouch (Kombu Green), Patta N039 Sling Bag 3.0 (Kombu Green), Patta Waffle Script Logo T-Shirt (Black Iris)…",
+   "ru": "Новинки: Patta Travel Pouch (Kombu Green), Patta N039 Sling Bag 3.0 (Kombu Green), Patta Waffle Script Logo T-Shirt (Black Iris)…",
+   "uk": "Новинки: Patta Travel Pouch (Kombu Green), Patta N039 Sling Bag 3.0 (Kombu Green), Patta Waffle Script Logo T-Shirt (Black Iris)…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://patta.nl/products/patta-travel-pouch-kombu-green"
   }
  },
  {
@@ -1045,9 +1245,9 @@
   "type": "drop",
   "date": "2026-12-10",
   "title": {
-   "en": "New in store: 71",
-   "ru": "Новинки в магазине: 71",
-   "uk": "Новинки в магазині: 71"
+   "en": "New in store: 70",
+   "ru": "Новинки в магазине: 70",
+   "uk": "Новинки в магазині: 70"
   },
   "summary": {
    "en": "New in: REVERSIBLE PLAID ZIP HOODIE NAVY, CAMO BEANIE SET (ARCTIC + WOODLAND), MORE MONEY CARDHOLDER CROCO  BLACK…",
@@ -1065,9 +1265,9 @@
   "type": "drop",
   "date": "2026-12-10",
   "title": {
-   "en": "New in store: 99",
-   "ru": "Новинки в магазине: 99",
-   "uk": "Новинки в магазині: 99"
+   "en": "New in store: 98",
+   "ru": "Новинки в магазине: 98",
+   "uk": "Новинки в магазині: 98"
   },
   "summary": {
    "en": "New in: Empire Knitted Jogger Pants, Mars Polo Sweater Blue, Mon Amour Striped Long-Sleeve Tee…",
@@ -1085,9 +1285,9 @@
   "type": "drop",
   "date": "2026-12-10",
   "title": {
-   "en": "New in store: 33",
-   "ru": "Новинки в магазине: 33",
-   "uk": "Новинки в магазині: 33"
+   "en": "New in store: 19",
+   "ru": "Новинки в магазине: 19",
+   "uk": "Новинки в магазині: 19"
   },
   "summary": {
    "en": "New in: Signar Heavy Knit Beanie Beige, Jerez Oversized Longsleeve Dark Red, Bitola Oversized Hoodie Black…",
@@ -1765,9 +1965,9 @@
   "type": "drop",
   "date": "2026-12-07",
   "title": {
-   "en": "New in store: 60",
-   "ru": "Новинки в магазине: 60",
-   "uk": "Новинки в магазині: 60"
+   "en": "New in store: 48",
+   "ru": "Новинки в магазине: 48",
+   "uk": "Новинки в магазині: 48"
   },
   "summary": {
    "en": "New in: Court Suede Chocolate, Loafer Hazy Beige, Mondo Grain Mix White…",
@@ -2725,14 +2925,14 @@
   "type": "drop",
   "date": "2026-12-01",
   "title": {
-   "en": "New in store: 21",
-   "ru": "Новинки в магазине: 21",
-   "uk": "Новинки в магазині: 21"
+   "en": "New in store: 2",
+   "ru": "Новинки в магазине: 2",
+   "uk": "Новинки в магазині: 2"
   },
   "summary": {
-   "en": "New in: MIXAM KNIT HOODIE, MIXAM KNIT HOODIE, REED V3 T-SHIRT…",
-   "ru": "Новинки: MIXAM KNIT HOODIE, MIXAM KNIT HOODIE, REED V3 T-SHIRT…",
-   "uk": "Новинки: MIXAM KNIT HOODIE, MIXAM KNIT HOODIE, REED V3 T-SHIRT…"
+   "en": "New in: MIXAM KNIT HOODIE, MIXAM KNIT HOODIE",
+   "ru": "Новинки: MIXAM KNIT HOODIE, MIXAM KNIT HOODIE",
+   "uk": "Новинки: MIXAM KNIT HOODIE, MIXAM KNIT HOODIE"
   },
   "source": {
    "kind": "shopify",
