@@ -1994,7 +1994,7 @@
    "ZW"
   ],
   "returnDays": 30,
-  "priced": "USD"
+  "priced": "EUR"
  },
  "jaded-london": {
   "name": "Jaded London",
@@ -5440,7 +5440,6 @@
    "AI",
    "AL",
    "AM",
-   "AO",
    "AR",
    "AT",
    "AU",
@@ -5453,7 +5452,6 @@
    "BE",
    "BF",
    "BG",
-   "BH",
    "BI",
    "BJ",
    "BM",
@@ -5516,6 +5514,7 @@
    "GQ",
    "GR",
    "GS",
+   "GT",
    "GW",
    "GY",
    "HK",
@@ -5532,7 +5531,6 @@
    "IT",
    "JE",
    "JM",
-   "JO",
    "JP",
    "KE",
    "KG",
@@ -5630,6 +5628,7 @@
    "TM",
    "TN",
    "TO",
+   "TR",
    "TT",
    "TV",
    "TW",
@@ -5649,6 +5648,7 @@
    "WS",
    "YE",
    "YT",
+   "ZA",
    "ZM",
    "ZW"
   ],
