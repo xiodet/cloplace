@@ -3,7 +3,7 @@
   "id": "nofaith-studios-sale-2026-12",
   "brandId": "nofaith-studios",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -23,7 +23,7 @@
   "id": "society-de-nobodies-sale-2026-12",
   "brandId": "society-de-nobodies",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −47%",
    "ru": "Скидки до −47%",
@@ -43,7 +43,7 @@
   "id": "divention-sale-2026-12",
   "brandId": "divention",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −63%",
    "ru": "Скидки до −63%",
@@ -63,7 +63,7 @@
   "id": "racer-worldwide-sale-2026-12",
   "brandId": "racer-worldwide",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −65%",
    "ru": "Скидки до −65%",
@@ -83,7 +83,7 @@
   "id": "lomalab-sale-2026-12",
   "brandId": "lomalab",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −29%",
    "ru": "Скидки до −29%",
@@ -103,7 +103,7 @@
   "id": "arte-antwerp-sale-2026-12",
   "brandId": "arte-antwerp",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −40%",
    "ru": "Скидки до −40%",
@@ -123,7 +123,7 @@
   "id": "dont-waste-culture-sale-2026-12",
   "brandId": "dont-waste-culture",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -136,14 +136,14 @@
   },
   "source": {
    "kind": "shopify",
-   "url": "https://dontwasteculture.com/products/oro-smart-wide-leg-pantalon-black"
+   "url": "https://dontwasteculture.com/products/gravelle-black"
   }
  },
  {
   "id": "edmmond-studios-sale-2026-12",
   "brandId": "edmmond-studios",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −20%",
    "ru": "Скидки до −20%",
@@ -163,11 +163,11 @@
   "id": "garment-workshop-sale-2026-12",
   "brandId": "garment-workshop",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
-   "en": "Sale: up to −59%",
-   "ru": "Скидки до −59%",
-   "uk": "Знижки до −59%"
+   "en": "Sale: up to −60%",
+   "ru": "Скидки до −60%",
+   "uk": "Знижки до −60%"
   },
   "summary": {
    "en": "22 items discounted.",
@@ -183,36 +183,36 @@
   "id": "grimey-sale-2026-12",
   "brandId": "grimey",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
-   "en": "Sale: up to −77%",
-   "ru": "Скидки до −77%",
-   "uk": "Знижки до −77%"
+   "en": "Sale: up to −78%",
+   "ru": "Скидки до −78%",
+   "uk": "Знижки до −78%"
   },
   "summary": {
-   "en": "18 items discounted.",
-   "ru": "18 вещей со скидкой.",
-   "uk": "18 речей зі знижкою."
+   "en": "26 items discounted.",
+   "ru": "26 вещей со скидкой.",
+   "uk": "26 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
-   "url": "https://grimey.com/products/pack-the-infamous-grey"
+   "url": "https://grimey.com/products/pantalon-grimey-snipes-x-grimey-true-roots-green-fall-22"
   }
  },
  {
   "id": "kaotiko-sale-2026-12",
   "brandId": "kaotiko",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
    "uk": "Знижки до −50%"
   },
   "summary": {
-   "en": "15 items discounted.",
-   "ru": "15 вещей со скидкой.",
-   "uk": "15 речей зі знижкою."
+   "en": "13 items discounted.",
+   "ru": "13 вещей со скидкой.",
+   "uk": "13 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
@@ -223,7 +223,7 @@
   "id": "low-lights-studios-sale-2026-12",
   "brandId": "low-lights-studios",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −78%",
    "ru": "Скидки до −78%",
@@ -243,7 +243,7 @@
   "id": "mki-miyuki-zoku-sale-2026-12",
   "brandId": "mki-miyuki-zoku",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −30%",
    "ru": "Скидки до −30%",
@@ -263,16 +263,16 @@
   "id": "more-money-more-love-sale-2026-12",
   "brandId": "more-money-more-love",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
-   "en": "Sale: up to −70%",
-   "ru": "Скидки до −70%",
-   "uk": "Знижки до −70%"
+   "en": "Sale: up to −74%",
+   "ru": "Скидки до −74%",
+   "uk": "Знижки до −74%"
   },
   "summary": {
-   "en": "83 items discounted.",
-   "ru": "83 вещи со скидкой.",
-   "uk": "83 речі зі знижкою."
+   "en": "64 items discounted.",
+   "ru": "64 вещи со скидкой.",
+   "uk": "64 речі зі знижкою."
   },
   "source": {
    "kind": "shopify",
@@ -283,27 +283,27 @@
   "id": "reternity-sale-2026-12",
   "brandId": "reternity",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
-   "en": "Sale: up to −50%",
-   "ru": "Скидки до −50%",
-   "uk": "Знижки до −50%"
+   "en": "Sale: up to −20%",
+   "ru": "Скидки до −20%",
+   "uk": "Знижки до −20%"
   },
   "summary": {
-   "en": "10 items discounted.",
-   "ru": "10 вещей со скидкой.",
-   "uk": "10 речей зі знижкою."
+   "en": "3 items discounted.",
+   "ru": "3 вещи со скидкой.",
+   "uk": "3 речі зі знижкою."
   },
   "source": {
    "kind": "shopify",
-   "url": "https://reternity.de/products/essential-straight-fit-bundle-light-blue-black"
+   "url": "https://reternity.de/products/the-signe-suit-pinstripe-grey"
   }
  },
  {
   "id": "trendt-vision-sale-2026-12",
   "brandId": "trendt-vision",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -323,7 +323,7 @@
   "id": "wrstbhvr-sale-2026-12",
   "brandId": "wrstbhvr",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -343,16 +343,16 @@
   "id": "ksenia-schnaider-sale-2026-12",
   "brandId": "ksenia-schnaider",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −79%",
    "ru": "Скидки до −79%",
    "uk": "Знижки до −79%"
   },
   "summary": {
-   "en": "48 items discounted.",
-   "ru": "48 вещей со скидкой.",
-   "uk": "48 речей зі знижкою."
+   "en": "47 items discounted.",
+   "ru": "47 вещей со скидкой.",
+   "uk": "47 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
@@ -363,27 +363,27 @@
   "id": "filling-pieces-sale-2026-12",
   "brandId": "filling-pieces",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −53%",
    "ru": "Скидки до −53%",
    "uk": "Знижки до −53%"
   },
   "summary": {
-   "en": "70 items discounted.",
-   "ru": "70 вещей со скидкой.",
-   "uk": "70 речей зі знижкою."
+   "en": "72 items discounted.",
+   "ru": "72 вещи со скидкой.",
+   "uk": "72 речі зі знижкою."
   },
   "source": {
    "kind": "shopify",
-   "url": "https://fillingpieces.com/products/court-suede-chocolate"
+   "url": "https://fillingpieces.com/products/loafer-reed-beige-green"
   }
  },
  {
   "id": "the-new-originals-sale-2026-12",
   "brandId": "the-new-originals",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −80%",
    "ru": "Скидки до −80%",
@@ -403,27 +403,27 @@
   "id": "polar-skate-co-sale-2026-12",
   "brandId": "polar-skate-co",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
-   "en": "Sale: up to −67%",
-   "ru": "Скидки до −67%",
-   "uk": "Знижки до −67%"
+   "en": "Sale: up to −6%",
+   "ru": "Скидки до −6%",
+   "uk": "Знижки до −6%"
   },
   "summary": {
-   "en": "43 items discounted.",
-   "ru": "43 вещи со скидкой.",
-   "uk": "43 речі зі знижкою."
+   "en": "8 items discounted.",
+   "ru": "8 вещей со скидкой.",
+   "uk": "8 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
-   "url": "https://polarskateco.com/products/nick-boserio-cut-out-blue"
+   "url": "https://polarskateco.com/products/emile-laurent-turtle-town"
   }
  },
  {
   "id": "soulland-sale-2026-12",
   "brandId": "soulland",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −80%",
    "ru": "Скидки до −80%",
@@ -443,7 +443,7 @@
   "id": "vicinity-sale-2026-12",
   "brandId": "vicinity",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −41%",
    "ru": "Скидки до −41%",
@@ -463,11 +463,11 @@
   "id": "misbhv-sale-2026-12",
   "brandId": "misbhv",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
-   "en": "Sale: up to −49%",
-   "ru": "Скидки до −49%",
-   "uk": "Знижки до −49%"
+   "en": "Sale: up to −50%",
+   "ru": "Скидки до −50%",
+   "uk": "Знижки до −50%"
   },
   "summary": {
    "en": "120 items discounted.",
@@ -483,7 +483,7 @@
   "id": "patta-sale-2026-12",
   "brandId": "patta",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −61%",
    "ru": "Скидки до −61%",
@@ -503,7 +503,7 @@
   "id": "olaf-hussein-sale-2026-12",
   "brandId": "olaf-hussein",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -523,7 +523,7 @@
   "id": "carne-bollente-sale-2026-12",
   "brandId": "carne-bollente",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −60%",
    "ru": "Скидки до −60%",
@@ -543,7 +543,7 @@
   "id": "antisocial-laboratory-sale-2026-12",
   "brandId": "antisocial-laboratory",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −14%",
    "ru": "Скидки до −14%",
@@ -563,7 +563,7 @@
   "id": "jaded-london-sale-2026-12",
   "brandId": "jaded-london",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -583,20 +583,180 @@
   "id": "represent-sale-2026-12",
   "brandId": "represent",
   "type": "sale",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": {
    "en": "Sale: up to −70%",
    "ru": "Скидки до −70%",
    "uk": "Знижки до −70%"
   },
   "summary": {
-   "en": "120 items discounted.",
-   "ru": "120 вещей со скидкой.",
-   "uk": "120 речей зі знижкою."
+   "en": "119 items discounted.",
+   "ru": "119 вещей со скидкой.",
+   "uk": "119 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
    "url": "https://uk.representclo.com/products/england-legacy-t-shirt-vintage-black"
+  }
+ },
+ {
+  "id": "jaded-london-drop-2026-12-22",
+  "brandId": "jaded-london",
+  "type": "drop",
+  "date": "2026-12-22",
+  "title": {
+   "en": "New in store: 43",
+   "ru": "Новинки в магазине: 43",
+   "uk": "Новинки в магазині: 43"
+  },
+  "summary": {
+   "en": "New in: Camo Ripstop Oversized Bomber Jacket, Camo Ripstop Oversized Bomber Jacket, Bitten Racer Vest Top in Green…",
+   "ru": "Новинки: Camo Ripstop Oversized Bomber Jacket, Camo Ripstop Oversized Bomber Jacket, Bitten Racer Vest Top in Green…",
+   "uk": "Новинки: Camo Ripstop Oversized Bomber Jacket, Camo Ripstop Oversized Bomber Jacket, Bitten Racer Vest Top in Green…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://jadedman.com/products/oversized-ripstop-camo-bomber-jacket"
+  }
+ },
+ {
+  "id": "dont-waste-culture-drop-2026-12-22",
+  "brandId": "dont-waste-culture",
+  "type": "drop",
+  "date": "2026-12-22",
+  "title": {
+   "en": "New in store: 81",
+   "ru": "Новинки в магазине: 81",
+   "uk": "Новинки в магазині: 81"
+  },
+  "summary": {
+   "en": "New in: Gravelle Pants | Black, Ulmira Jeans | Sand Pale, Gale Hoodie | Khaki…",
+   "ru": "Новинки: Gravelle Pants | Black, Ulmira Jeans | Sand Pale, Gale Hoodie | Khaki…",
+   "uk": "Новинки: Gravelle Pants | Black, Ulmira Jeans | Sand Pale, Gale Hoodie | Khaki…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://dontwasteculture.com/products/gravelle-black"
+  }
+ },
+ {
+  "id": "edmmond-studios-drop-2026-12-22",
+  "brandId": "edmmond-studios",
+  "type": "drop",
+  "date": "2026-12-22",
+  "title": {
+   "en": "New in store: 11",
+   "ru": "Новинки в магазине: 11",
+   "uk": "Новинки в магазині: 11"
+  },
+  "summary": {
+   "en": "New in: EDMMOND RADIO CANDLE, DUCK KEYRING, ARTISTIC SPLENDOUR LIGHTER…",
+   "ru": "Новинки: EDMMOND RADIO CANDLE, DUCK KEYRING, ARTISTIC SPLENDOUR LIGHTER…",
+   "uk": "Новинки: EDMMOND RADIO CANDLE, DUCK KEYRING, ARTISTIC SPLENDOUR LIGHTER…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://edmmond.com/products/edmmond-radio-candle"
+  }
+ },
+ {
+  "id": "grimey-drop-2026-12-22",
+  "brandId": "grimey",
+  "type": "drop",
+  "date": "2026-12-22",
+  "title": {
+   "en": "New in store: 33",
+   "ru": "Новинки в магазине: 33",
+   "uk": "Новинки в магазині: 33"
+  },
+  "summary": {
+   "en": "New in: Pantalón Grimey \"SNIPES X GRIMEY TRUE ROOTS\"- Green | Fall 22, Pantalón Grimey \"DUST STORM\" Tie & Dye - Brown, Camiseta Manga larga Grimey NINE WINDS LS - Coral…",
+   "ru": "Новинки: Pantalón Grimey \"SNIPES X GRIMEY TRUE ROOTS\"- Green | Fall 22, Pantalón Grimey \"DUST STORM\" Tie & Dye - Brown, Camiseta Manga larga Grimey NINE WINDS LS - Coral…",
+   "uk": "Новинки: Pantalón Grimey \"SNIPES X GRIMEY TRUE ROOTS\"- Green | Fall 22, Pantalón Grimey \"DUST STORM\" Tie & Dye - Brown, Camiseta Manga larga Grimey NINE WINDS LS - Coral…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://grimey.com/products/pantalon-grimey-snipes-x-grimey-true-roots-green-fall-22"
+  }
+ },
+ {
+  "id": "kaotiko-drop-2026-12-22",
+  "brandId": "kaotiko",
+  "type": "drop",
+  "date": "2026-12-22",
+  "title": {
+   "en": "New in store: 8",
+   "ru": "Новинки в магазине: 8",
+   "uk": "Новинки в магазині: 8"
+  },
+  "summary": {
+   "en": "New in: Sudadera Zip Clark Ivory Sky, Sudadera Walker Bone Forest, Sudadera Half-Zip Clark Bone/Green…",
+   "ru": "Новинки: Sudadera Zip Clark Ivory Sky, Sudadera Walker Bone Forest, Sudadera Half-Zip Clark Bone/Green…",
+   "uk": "Новинки: Sudadera Zip Clark Ivory Sky, Sudadera Walker Bone Forest, Sudadera Half-Zip Clark Bone/Green…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://kaotikobcn.com/products/crew-zip-clark-ivory-sky-navy"
+  }
+ },
+ {
+  "id": "named-collective-drop-2026-12-22",
+  "brandId": "named-collective",
+  "type": "drop",
+  "date": "2026-12-22",
+  "title": {
+   "en": "New in store: 76",
+   "ru": "Новинки в магазине: 76",
+   "uk": "Новинки в магазині: 76"
+  },
+  "summary": {
+   "en": "New in: FALLEN RHINESTONE OVERSIZED SWEATPANTS WASHED NAVY, FALLEN FAUX FUR RHINESTONE ZIP HOODIE WASHED NAVY (DETACHABLE FUR), THORN RHINESTONE OVERSIZED SWEATPANTS DARK BROWN…",
+   "ru": "Новинки: FALLEN RHINESTONE OVERSIZED SWEATPANTS WASHED NAVY, FALLEN FAUX FUR RHINESTONE ZIP HOODIE WASHED NAVY (DETACHABLE FUR), THORN RHINESTONE OVERSIZED SWEATPANTS DARK BROWN…",
+   "uk": "Новинки: FALLEN RHINESTONE OVERSIZED SWEATPANTS WASHED NAVY, FALLEN FAUX FUR RHINESTONE ZIP HOODIE WASHED NAVY (DETACHABLE FUR), THORN RHINESTONE OVERSIZED SWEATPANTS DARK BROWN…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://namedcollective.com/products/fallen-rhinestone-oversized-sweatpants-washed-navy"
+  }
+ },
+ {
+  "id": "ksenia-schnaider-drop-2026-12-22",
+  "brandId": "ksenia-schnaider",
+  "type": "drop",
+  "date": "2026-12-22",
+  "title": {
+   "en": "New in store: 1",
+   "ru": "Новинки в магазине: 1",
+   "uk": "Новинки в магазині: 1"
+  },
+  "summary": {
+   "en": "New in: T-shirt with Price Tag",
+   "ru": "Новинки: T-shirt with Price Tag",
+   "uk": "Новинки: T-shirt with Price Tag"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://kseniaschnaider.com/products/t-shirt-with-price-tag-pink"
+  }
+ },
+ {
+  "id": "filling-pieces-drop-2026-12-22",
+  "brandId": "filling-pieces",
+  "type": "drop",
+  "date": "2026-12-22",
+  "title": {
+   "en": "New in store: 6",
+   "ru": "Новинки в магазине: 6",
+   "uk": "Новинки в магазині: 6"
+  },
+  "summary": {
+   "en": "New in: Loafer Reed Beige / Green, Low Top Organic Suede Dark Grey, Mondo Float Suede Perforated Stone…",
+   "ru": "Новинки: Loafer Reed Beige / Green, Low Top Organic Suede Dark Grey, Mondo Float Suede Perforated Stone…",
+   "uk": "Новинки: Loafer Reed Beige / Green, Low Top Organic Suede Dark Grey, Mondo Float Suede Perforated Stone…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://fillingpieces.com/products/loafer-reed-beige-green"
   }
  },
  {
@@ -685,18 +845,18 @@
   "type": "drop",
   "date": "2026-12-21",
   "title": {
-   "en": "New in store: 29",
-   "ru": "Новинки в магазине: 29",
-   "uk": "Новинки в магазині: 29"
+   "en": "New in store: 25",
+   "ru": "Новинки в магазине: 25",
+   "uk": "Новинки в магазині: 25"
   },
   "summary": {
-   "en": "New in: Merino Beanie Hat Morse Code Logo RD-MRNBHMCL (FW26) BLACK, Merino Beanie Hat Morse Code Logo RD-MRNBHMCL (FW26) GREY, Broken Swords Sticker RD-BSS…",
-   "ru": "Новинки: Merino Beanie Hat Morse Code Logo RD-MRNBHMCL (FW26) BLACK, Merino Beanie Hat Morse Code Logo RD-MRNBHMCL (FW26) GREY, Broken Swords Sticker RD-BSS…",
-   "uk": "Новинки: Merino Beanie Hat Morse Code Logo RD-MRNBHMCL (FW26) BLACK, Merino Beanie Hat Morse Code Logo RD-MRNBHMCL (FW26) GREY, Broken Swords Sticker RD-BSS…"
+   "en": "New in: Broken Swords Sticker RD-BSS, Knight Logo Sticker RD-KLS, Mima Shikoku Pants Gen.3 RD-MSP_GEN.3 BROWN…",
+   "ru": "Новинки: Broken Swords Sticker RD-BSS, Knight Logo Sticker RD-KLS, Mima Shikoku Pants Gen.3 RD-MSP_GEN.3 BROWN…",
+   "uk": "Новинки: Broken Swords Sticker RD-BSS, Knight Logo Sticker RD-KLS, Mima Shikoku Pants Gen.3 RD-MSP_GEN.3 BROWN…"
   },
   "source": {
    "kind": "shopify",
-   "url": "https://riotdivision.tech/products/merino-beanie-hat-morse-code-logo-rd-mrnbhmcl-fw26-black"
+   "url": "https://riotdivision.tech/products/broken-swords-sticker-rd-bss"
   }
  },
  {
@@ -737,6 +897,26 @@
   "source": {
    "kind": "shopify",
    "url": "https://theneworiginals.eu/products/3-tees-mystery-box"
+  }
+ },
+ {
+  "id": "more-money-more-love-drop-2026-12-21",
+  "brandId": "more-money-more-love",
+  "type": "drop",
+  "date": "2026-12-21",
+  "title": {
+   "en": "New in store: 21",
+   "ru": "Новинки в магазине: 21",
+   "uk": "Новинки в магазині: 21"
+  },
+  "summary": {
+   "en": "New in: MYSTERY GRAPHIC BOX, ULTIMATE MYSTERY BASICS BOX, LARGE MYSTERY BOX…",
+   "ru": "Новинки: MYSTERY GRAPHIC BOX, ULTIMATE MYSTERY BASICS BOX, LARGE MYSTERY BOX…",
+   "uk": "Новинки: MYSTERY GRAPHIC BOX, ULTIMATE MYSTERY BASICS BOX, LARGE MYSTERY BOX…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://moremoneymorelove.de/products/mystery-graphic-box"
   }
  },
  {
@@ -945,9 +1125,9 @@
   "type": "drop",
   "date": "2026-12-18",
   "title": {
-   "en": "New in store: 24",
-   "ru": "Новинки в магазине: 24",
-   "uk": "Новинки в магазині: 24"
+   "en": "New in store: 9",
+   "ru": "Новинки в магазине: 9",
+   "uk": "Новинки в магазині: 9"
   },
   "summary": {
    "en": "New in: CARD HOLDER BLACK, TEKKEN 8 LS TEE WHITE, TEKKEN 8 DAD HAT BLACK…",
@@ -965,9 +1145,9 @@
   "type": "drop",
   "date": "2026-12-18",
   "title": {
-   "en": "New in store: 33",
-   "ru": "Новинки в магазине: 33",
-   "uk": "Новинки в магазині: 33"
+   "en": "New in store: 16",
+   "ru": "Новинки в магазине: 16",
+   "uk": "Новинки в магазині: 16"
   },
   "summary": {
    "en": "New in: Prov x Polar | Eddy Zip Hoodie - Black Melange, Prov x Polar | Mitchell LS Shirt | Overdyed, Prov x Polar | LS Tee | Cherub - Dirty Brown…",
@@ -1305,9 +1485,9 @@
   "type": "drop",
   "date": "2026-12-16",
   "title": {
-   "en": "New in store: 62",
-   "ru": "Новинки в магазине: 62",
-   "uk": "Новинки в магазині: 62"
+   "en": "New in store: 13",
+   "ru": "Новинки в магазине: 13",
+   "uk": "Новинки в магазині: 13"
   },
   "summary": {
    "en": "New in: Classic Tank Top, Drôle Beret, D Miroir Trackpant…",
