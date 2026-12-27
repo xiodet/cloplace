@@ -3,7 +3,7 @@
   "id": "nofaith-studios-sale-2026-12",
   "brandId": "nofaith-studios",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −55%",
    "ru": "Скидки до −55%",
@@ -23,7 +23,7 @@
   "id": "society-de-nobodies-sale-2026-12",
   "brandId": "society-de-nobodies",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −47%",
    "ru": "Скидки до −47%",
@@ -43,7 +43,7 @@
   "id": "divention-sale-2026-12",
   "brandId": "divention",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −63%",
    "ru": "Скидки до −63%",
@@ -63,7 +63,7 @@
   "id": "racer-worldwide-sale-2026-12",
   "brandId": "racer-worldwide",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −65%",
    "ru": "Скидки до −65%",
@@ -83,7 +83,7 @@
   "id": "lomalab-sale-2026-12",
   "brandId": "lomalab",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −29%",
    "ru": "Скидки до −29%",
@@ -103,7 +103,7 @@
   "id": "arte-antwerp-sale-2026-12",
   "brandId": "arte-antwerp",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −40%",
    "ru": "Скидки до −40%",
@@ -123,7 +123,7 @@
   "id": "dont-waste-culture-sale-2026-12",
   "brandId": "dont-waste-culture",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -136,14 +136,14 @@
   },
   "source": {
    "kind": "shopify",
-   "url": "https://dontwasteculture.com/products/ori-longsleeve-light-blue"
+   "url": "https://dontwasteculture.com/products/millet-beige"
   }
  },
  {
   "id": "edmmond-studios-sale-2026-12",
   "brandId": "edmmond-studios",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −20%",
    "ru": "Скидки до −20%",
@@ -163,7 +163,7 @@
   "id": "garment-workshop-sale-2026-12",
   "brandId": "garment-workshop",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −59%",
    "ru": "Скидки до −59%",
@@ -183,7 +183,7 @@
   "id": "grimey-sale-2026-12",
   "brandId": "grimey",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −78%",
    "ru": "Скидки до −78%",
@@ -203,7 +203,7 @@
   "id": "kaotiko-sale-2026-12",
   "brandId": "kaotiko",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -223,27 +223,27 @@
   "id": "low-lights-studios-sale-2026-12",
   "brandId": "low-lights-studios",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −78%",
    "ru": "Скидки до −78%",
    "uk": "Знижки до −78%"
   },
   "summary": {
-   "en": "87 items discounted.",
-   "ru": "87 вещей со скидкой.",
-   "uk": "87 речей зі знижкою."
+   "en": "90 items discounted.",
+   "ru": "90 вещей со скидкой.",
+   "uk": "90 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
-   "url": "https://lowlightsstudios.com/products/lmnts-jogger-pants-grey-stone-wash"
+   "url": "https://lowlightsstudios.com/products/baggy-denim-washed-blue"
   }
  },
  {
   "id": "mki-miyuki-zoku-sale-2026-12",
   "brandId": "mki-miyuki-zoku",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −30%",
    "ru": "Скидки до −30%",
@@ -263,27 +263,27 @@
   "id": "more-money-more-love-sale-2026-12",
   "brandId": "more-money-more-love",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −85%",
    "ru": "Скидки до −85%",
    "uk": "Знижки до −85%"
   },
   "summary": {
-   "en": "88 items discounted.",
-   "ru": "88 вещей со скидкой.",
-   "uk": "88 речей зі знижкою."
+   "en": "94 items discounted.",
+   "ru": "94 вещи со скидкой.",
+   "uk": "94 речі зі знижкою."
   },
   "source": {
    "kind": "shopify",
-   "url": "https://moremoneymorelove.de/products/stacks-jogger-2"
+   "url": "https://moremoneymorelove.de/products/varsity-tee-white"
   }
  },
  {
   "id": "reternity-sale-2026-12",
   "brandId": "reternity",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −20%",
    "ru": "Скидки до −20%",
@@ -303,7 +303,7 @@
   "id": "trendt-vision-sale-2026-12",
   "brandId": "trendt-vision",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -323,7 +323,7 @@
   "id": "wrstbhvr-sale-2026-12",
   "brandId": "wrstbhvr",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -343,7 +343,7 @@
   "id": "ksenia-schnaider-sale-2026-12",
   "brandId": "ksenia-schnaider",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −75%",
    "ru": "Скидки до −75%",
@@ -363,7 +363,7 @@
   "id": "filling-pieces-sale-2026-12",
   "brandId": "filling-pieces",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −53%",
    "ru": "Скидки до −53%",
@@ -383,7 +383,7 @@
   "id": "the-new-originals-sale-2026-12",
   "brandId": "the-new-originals",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −80%",
    "ru": "Скидки до −80%",
@@ -403,27 +403,27 @@
   "id": "soulland-sale-2026-12",
   "brandId": "soulland",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −80%",
    "ru": "Скидки до −80%",
    "uk": "Знижки до −80%"
   },
   "summary": {
-   "en": "30 items discounted.",
-   "ru": "30 вещей со скидкой.",
-   "uk": "30 речей зі знижкою."
+   "en": "32 items discounted.",
+   "ru": "32 вещи со скидкой.",
+   "uk": "32 речі зі знижкою."
   },
   "source": {
    "kind": "shopify",
-   "url": "https://soulland.com/products/reseller-koda-sweatshirt-m-l"
+   "url": "https://soulland.com/products/reseller-melange-blazer-l"
   }
  },
  {
   "id": "vicinity-sale-2026-12",
   "brandId": "vicinity",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −41%",
    "ru": "Скидки до −41%",
@@ -443,7 +443,7 @@
   "id": "misbhv-sale-2026-12",
   "brandId": "misbhv",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -463,7 +463,7 @@
   "id": "patta-sale-2026-12",
   "brandId": "patta",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −61%",
    "ru": "Скидки до −61%",
@@ -483,7 +483,7 @@
   "id": "olaf-hussein-sale-2026-12",
   "brandId": "olaf-hussein",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −50%",
    "ru": "Скидки до −50%",
@@ -503,16 +503,16 @@
   "id": "carne-bollente-sale-2026-12",
   "brandId": "carne-bollente",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −60%",
    "ru": "Скидки до −60%",
    "uk": "Знижки до −60%"
   },
   "summary": {
-   "en": "107 items discounted.",
-   "ru": "107 вещей со скидкой.",
-   "uk": "107 речей зі знижкою."
+   "en": "108 items discounted.",
+   "ru": "108 вещей со скидкой.",
+   "uk": "108 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
@@ -523,7 +523,7 @@
   "id": "antisocial-laboratory-sale-2026-12",
   "brandId": "antisocial-laboratory",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −14%",
    "ru": "Скидки до −14%",
@@ -543,7 +543,7 @@
   "id": "jaded-london-sale-2026-12",
   "brandId": "jaded-london",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −70%",
    "ru": "Скидки до −70%",
@@ -563,7 +563,7 @@
   "id": "represent-sale-2026-12",
   "brandId": "represent",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −70%",
    "ru": "Скидки до −70%",
@@ -583,20 +583,60 @@
   "id": "named-collective-sale-2026-12",
   "brandId": "named-collective",
   "type": "sale",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": {
    "en": "Sale: up to −70%",
    "ru": "Скидки до −70%",
    "uk": "Знижки до −70%"
   },
   "summary": {
-   "en": "116 items discounted.",
-   "ru": "116 вещей со скидкой.",
-   "uk": "116 речей зі знижкою."
+   "en": "120 items discounted.",
+   "ru": "120 вещей со скидкой.",
+   "uk": "120 речей зі знижкою."
   },
   "source": {
    "kind": "shopify",
    "url": "https://namedcollective.com/products/trinket-motif-ruffle-micro-skirt-grey-marl"
+  }
+ },
+ {
+  "id": "dont-waste-culture-drop-2026-12-27",
+  "brandId": "dont-waste-culture",
+  "type": "drop",
+  "date": "2026-12-27",
+  "title": {
+   "en": "New in store: 72",
+   "ru": "Новинки в магазине: 72",
+   "uk": "Новинки в магазині: 72"
+  },
+  "summary": {
+   "en": "New in: Millet | Beige, Emrys | Dark Blue, Emrys | Stone…",
+   "ru": "Новинки: Millet | Beige, Emrys | Dark Blue, Emrys | Stone…",
+   "uk": "Новинки: Millet | Beige, Emrys | Dark Blue, Emrys | Stone…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://dontwasteculture.com/products/millet-beige"
+  }
+ },
+ {
+  "id": "soulland-drop-2026-12-27",
+  "brandId": "soulland",
+  "type": "drop",
+  "date": "2026-12-27",
+  "title": {
+   "en": "New in store: 3",
+   "ru": "Новинки в магазине: 3",
+   "uk": "Новинки в магазині: 3"
+  },
+  "summary": {
+   "en": "New in: Reseller Melange Blazer - L, Reseller Flower Logo T-shirt - XL, Reseller Fadi pants - XL",
+   "ru": "Новинки: Reseller Melange Blazer - L, Reseller Flower Logo T-shirt - XL, Reseller Fadi pants - XL",
+   "uk": "Новинки: Reseller Melange Blazer - L, Reseller Flower Logo T-shirt - XL, Reseller Fadi pants - XL"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://soulland.com/products/reseller-melange-blazer-l"
   }
  },
  {
@@ -605,18 +645,18 @@
   "type": "drop",
   "date": "2026-12-26",
   "title": {
-   "en": "New in store: 35",
-   "ru": "Новинки в магазине: 35",
-   "uk": "Новинки в магазині: 35"
+   "en": "New in store: 47",
+   "ru": "Новинки в магазине: 47",
+   "uk": "Новинки в магазині: 47"
   },
   "summary": {
-   "en": "New in: STACKS JOGGER GREY MELANGE, STACKS JOGGER GREEN, OPEN LEG JOGGER NAVY V1.0…",
-   "ru": "Новинки: STACKS JOGGER GREY MELANGE, STACKS JOGGER GREEN, OPEN LEG JOGGER NAVY V1.0…",
-   "uk": "Новинки: STACKS JOGGER GREY MELANGE, STACKS JOGGER GREEN, OPEN LEG JOGGER NAVY V1.0…"
+   "en": "New in: LOST BOND HOODIE ALL BLACK, WET DREAM TEE NAVY, VARSITY TEE WHITE…",
+   "ru": "Новинки: LOST BOND HOODIE ALL BLACK, WET DREAM TEE NAVY, VARSITY TEE WHITE…",
+   "uk": "Новинки: LOST BOND HOODIE ALL BLACK, WET DREAM TEE NAVY, VARSITY TEE WHITE…"
   },
   "source": {
    "kind": "shopify",
-   "url": "https://moremoneymorelove.de/products/stacks-jogger-2"
+   "url": "https://moremoneymorelove.de/products/lost-bond-hoodie-all-black"
   }
  },
  {
@@ -630,13 +670,13 @@
    "uk": "Новинки в магазині: 120"
   },
   "summary": {
-   "en": "New in: MYSTERY BOX EDITION 4 (INCLUDES LTD EDITION FALLEN SET), MYSTERY BOX EDITION 3 (INCLUDES LTD EDITION FERAL SET), MYSTERY BOX EDITION 2 (INCLUDES LTD EDITION THORN SET)…",
-   "ru": "Новинки: MYSTERY BOX EDITION 4 (INCLUDES LTD EDITION FALLEN SET), MYSTERY BOX EDITION 3 (INCLUDES LTD EDITION FERAL SET), MYSTERY BOX EDITION 2 (INCLUDES LTD EDITION THORN SET)…",
-   "uk": "Новинки: MYSTERY BOX EDITION 4 (INCLUDES LTD EDITION FALLEN SET), MYSTERY BOX EDITION 3 (INCLUDES LTD EDITION FERAL SET), MYSTERY BOX EDITION 2 (INCLUDES LTD EDITION THORN SET)…"
+   "en": "New in: TRINKET MOTIF RUFFLE MICRO SKIRT GREY MARL, Cold Heart Cracked Print Oversized Tee, DECONSTRUCTED SWEATPANTS GREY MARL…",
+   "ru": "Новинки: TRINKET MOTIF RUFFLE MICRO SKIRT GREY MARL, Cold Heart Cracked Print Oversized Tee, DECONSTRUCTED SWEATPANTS GREY MARL…",
+   "uk": "Новинки: TRINKET MOTIF RUFFLE MICRO SKIRT GREY MARL, Cold Heart Cracked Print Oversized Tee, DECONSTRUCTED SWEATPANTS GREY MARL…"
   },
   "source": {
    "kind": "shopify",
-   "url": "https://namedcollective.com/products/edition-4-boxing-day-2026-mystery-box"
+   "url": "https://namedcollective.com/products/trinket-motif-ruffle-micro-skirt-grey-marl"
   }
  },
  {
@@ -645,18 +685,38 @@
   "type": "drop",
   "date": "2026-12-26",
   "title": {
-   "en": "New in store: 17",
-   "ru": "Новинки в магазине: 17",
-   "uk": "Новинки в магазині: 17"
+   "en": "New in store: 18",
+   "ru": "Новинки в магазине: 18",
+   "uk": "Новинки в магазині: 18"
   },
   "summary": {
-   "en": "New in: Achilles Sticker RD-ACLSS, Steeled for Battle T-Shirt RD-SFBTS2 BLACK, Steeled for Battle T-Shirt RD-SFBTS2 WHITE…",
-   "ru": "Новинки: Achilles Sticker RD-ACLSS, Steeled for Battle T-Shirt RD-SFBTS2 BLACK, Steeled for Battle T-Shirt RD-SFBTS2 WHITE…",
-   "uk": "Новинки: Achilles Sticker RD-ACLSS, Steeled for Battle T-Shirt RD-SFBTS2 BLACK, Steeled for Battle T-Shirt RD-SFBTS2 WHITE…"
+   "en": "New in: Middleweight Urban Bag Gen.1 RD-MWUB_GEN.1 (FW26) BLACK, Achilles Sticker RD-ACLSS, Steeled for Battle T-Shirt RD-SFBTS2 BLACK…",
+   "ru": "Новинки: Middleweight Urban Bag Gen.1 RD-MWUB_GEN.1 (FW26) BLACK, Achilles Sticker RD-ACLSS, Steeled for Battle T-Shirt RD-SFBTS2 BLACK…",
+   "uk": "Новинки: Middleweight Urban Bag Gen.1 RD-MWUB_GEN.1 (FW26) BLACK, Achilles Sticker RD-ACLSS, Steeled for Battle T-Shirt RD-SFBTS2 BLACK…"
   },
   "source": {
    "kind": "shopify",
-   "url": "https://riotdivision.tech/products/achilles-sticker-rd-aclss"
+   "url": "https://riotdivision.tech/products/middleweight-urban-bag-gen-1-rd-mwub_gen-1-fw26-black"
+  }
+ },
+ {
+  "id": "low-lights-studios-drop-2026-12-26",
+  "brandId": "low-lights-studios",
+  "type": "drop",
+  "date": "2026-12-26",
+  "title": {
+   "en": "New in store: 24",
+   "ru": "Новинки в магазине: 24",
+   "uk": "Новинки в магазині: 24"
+  },
+  "summary": {
+   "en": "New in: Vintage Denim Pants Navy, Grime Denim Pants, Dune Dusk Denim Pants…",
+   "ru": "Новинки: Vintage Denim Pants Navy, Grime Denim Pants, Dune Dusk Denim Pants…",
+   "uk": "Новинки: Vintage Denim Pants Navy, Grime Denim Pants, Dune Dusk Denim Pants…"
+  },
+  "source": {
+   "kind": "shopify",
+   "url": "https://lowlightsstudios.com/products/vintage-denim-pants-navy"
   }
  },
  {
